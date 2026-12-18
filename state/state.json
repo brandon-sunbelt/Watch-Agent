@@ -1,1088 +1,657 @@
 {
   "seen": [
-    "4694a6ac147a6474",
-    "ad52e91e7464a130",
-    "a18c499fb58e9dcd",
-    "15c604bc56b2954f",
-    "31412ef0c7b49a78",
-    "3ca97afd490d6f82",
-    "2c7e62c737d7d1e9",
-    "87d5c2286c4d3ddb",
-    "963cc03b25cbd131",
-    "5f6ff4d9a2d001be",
-    "4b789356149ab921",
-    "4f88b39c05448f10",
-    "58928dfa700a5467",
-    "1dfe0fd531e11336",
-    "4e281f7ceebcc77c",
-    "25d191a58d605f9a",
-    "0890926b4eaaab27",
-    "3692879bdfc61885",
-    "244bcdea956832ee",
-    "4171c3eafc37d380",
-    "01f251c7eb67155f",
-    "c0cdc2fc51c74bdc",
-    "64cf46402ca4055f",
-    "5dea5fdcaa5103fa",
-    "21fe25bcdb5a4626",
-    "86b94ae09d931d5c",
-    "414f6e4fd3be206d",
-    "52246875e46fa796",
-    "a939e465017dae3a",
-    "761d7e8814e95c07",
-    "d737edf798b9e96a",
-    "9d7b97c48a0680c8",
-    "ca47554af7eca924",
-    "b26db08176e53d19",
-    "d42d83f4d935dda5",
-    "53c9b38377128659",
-    "e8d9b15cee8a4e9f",
-    "8b3a851273083bda",
-    "45edc1acc7e41d43",
-    "a395a1abddc3304d",
-    "b5a7de0b7d39f17d",
-    "ae260495fc66a697",
-    "a4856c3363c6c680",
-    "553330fb65564038",
-    "2c96e4922a92bfd9",
-    "96005ea3b3d70b3a",
-    "dd58e29d9465d025",
-    "f08fc0228166b2d1",
-    "dac3268567c23fef",
-    "2f8fa10ee7187e32",
-    "c82a5794a80ca7c6",
-    "497b34037a877b8a",
-    "244130a5493e71f9",
-    "07275272f6070fd6",
-    "f9adadbc94802db8",
-    "d09c5817c8427102",
-    "476ebae90c9fa601",
-    "e6154fa00c77f383",
-    "a4bd8e9e9eb7b7e6",
-    "abbe542de1a04fb3",
-    "5d13f3ad896d47a3",
-    "a67f61ff84cd3224",
-    "db8c1152d08a12a2",
-    "ad695e9204054150",
-    "d1180195a027c898",
-    "f93a74ee4db2c33a",
-    "9be4f643d3351bd6",
-    "3436d900b4ed47e4",
-    "54f2730dd2070e8e",
-    "a9273a98ba086a41",
-    "bb40e0d1be23c308",
-    "fb3bfebdc9215416",
-    "7e365d36a258758c",
-    "64acb4519ac67806",
-    "adcf87852f4512de",
-    "facace5ca605f36e",
-    "8c55a5cac3183e24",
-    "34d1e9f01aadee1b",
-    "5c685310eb49d4c0",
-    "2b4201de6e243574",
-    "bafe4c34b562250a",
-    "b3423f4fbaa9751a",
-    "b81337a6a4bf223c",
-    "673715ef07aa9168",
-    "6da854ca6edae65f",
-    "e5ada2a47b84be2d",
-    "7e865edcd1a8ca36",
-    "e80ba0c015d2141b",
-    "2d26e896556f26fe",
-    "a7d53eade3b319f6",
-    "fb8562c8872d4db6",
-    "f3d294ffd4ae7da4",
-    "4d60458897033e21",
-    "b1d8f54ddf3652c4",
-    "091f2277a9110797",
-    "4e6c6a7f4b5a728e",
-    "7dbb98d88ac61462",
-    "7a7c9b38cae00386",
-    "ce7f12d78b600526",
-    "3d69cd7f2e65e6f6",
-    "cfbb85f4505ccb41",
-    "433165d80a49799d",
-    "e1da9e221d726197",
-    "8cc826546bbf2d6f",
-    "f7d92c8731c61e91",
-    "4076b67a1b56971d",
-    "bb524eb14067fea8",
-    "b6e64b11e0d430b3",
-    "36c7ee3f78aeb77f",
-    "0de4e2e622a9e89b",
-    "4968e81a91cada4f",
-    "5d1db5930fa40ad4",
-    "37783ecfd9a3d6be",
-    "bd362ada45065046",
-    "ab5935cab99f6807",
-    "241b49bb0f6d956b",
-    "b2ff8e1cbea90a11",
-    "a18cf5abf7808ce5",
-    "d45dfa357b4e3a23",
-    "d62879ab84114c8f",
-    "4798b4d42c4179f4",
-    "aa4059bc26a67aa5",
-    "50af3da152590989",
-    "210df86b6ffe8081",
-    "7aeaf66994e6c958",
-    "6e0712171b35c916",
-    "a057f714365d172c",
-    "6400e5b8ed085375",
-    "1b5f95ace556f058",
-    "48ea4977c1ce11bf",
-    "067569158db95229",
-    "ccb143036847162a",
-    "5e405d45bf3af1e3",
-    "3bbdd18b42ce9dfd",
-    "40cdd5cab5a0c974",
-    "dba1b16fe2ff92af",
-    "3e60a17a6a69a7c1",
-    "68b82367c551fc59",
-    "7ea7573eed08d4d1",
-    "2a69e82a1b6b0f76",
-    "7828a2a45538dc26",
-    "ecdb7cc9f1cc6c69",
-    "89bdd3a8d00bf9dd",
-    "7ff70c9063179049",
-    "b435dd93eb79e279",
-    "2aad03b6a52fcb62",
-    "301d581ece3a7569",
-    "5ad4d9b730f706ea",
-    "7a41df7ff0510eae",
-    "f8f855453b2d492b",
-    "e975ca9970408716",
-    "aba63ac8afd433ad",
-    "95b49ed3f7b3c2ae",
-    "58426d518f849d01",
-    "1920c699c010429d",
-    "bb6b5f41024eb9e1",
-    "a83544541c03ad43",
-    "353279d565398cb2",
-    "72cda157838004dc",
-    "762b8bc16d448f3a",
-    "10fb06d3ec8b1f06",
-    "0c215d14b5a4d973",
-    "71da6259bf0a2c99",
-    "132b70ddfbb7124f",
-    "f1b5eded0be5c81d",
-    "d43713a73e07cd72",
-    "80a1f700ec266371",
-    "63cbb94a39b7ff2b",
-    "44c157ca1e4916c6",
-    "925edb445f10ebb0",
-    "188c86f0b2cb0505",
-    "a99a4191ce95c9a3",
-    "d411b6a155a7ab0c",
-    "440261b314123940",
-    "30b261449fe377b8",
-    "636cfb4ef6ca7e6d",
-    "9b9c8df6f6e0d7d3",
-    "716ea4576135f4a8",
-    "3f34fa49b4e3de80",
-    "a5c98373fd48555f",
-    "6936dd5f064690e4",
-    "35690f6dd935ae8c",
-    "7c9e0be8a42e9f30",
-    "2e77e9341108d950",
-    "2155842a97bbd2ce",
-    "6328d73f63e33ccb",
-    "e2d3a54e2c089ccb",
-    "2240d5798750a6f9",
-    "bfcc2cc1a626bbd0",
-    "fdbebe96233daed5",
-    "0b1d6f72ba649b11",
-    "3b9870865aff3f23",
-    "c9a3c637fbfbd6d8",
-    "d7800bae17af2796",
-    "b0c41297b6b6984a",
-    "44fc8f8ede82e56f",
-    "dfed9953938c02e6",
-    "8d37f96dbc18b7ab",
-    "e5c2be9a89f09a30",
-    "93749bd8dee2913f",
-    "a10c5358536f40ee",
-    "83bc28607498a8e0",
-    "e3b7f470eb123db0",
-    "5510b4f8ceb47e5a",
-    "8e1538cca0b5855d",
-    "677dad85869ede51",
-    "20f7fd06373b4fd4",
-    "81f28eae3027b53e",
-    "92702a7e43d2fd4b",
-    "bfe3c79820243433",
-    "5f42cbf529ba57cf",
-    "c891fbdc171e4698",
-    "fb40314cc1c08c01",
-    "11954591ed18754a",
-    "120bac82ccc4b6f7",
-    "39b40660a0bca439",
-    "dea75d6d4325a45b",
-    "68a511e5eb424c9a",
-    "fb1080ae671be969",
-    "c093a357186ed70b",
-    "07c7b58f6595cde4",
-    "4fd987f74729c644",
-    "4e427f1641529fb4",
-    "b77f90e2c9ebdc40",
-    "74b2fafd60bbb179",
-    "0e6a9df919939af0",
-    "5651010e3534f672",
-    "690f68c16ecc4a84",
-    "43d6127adef4fe64",
-    "be7fdf297233d6dd",
-    "006870013a1c8982",
-    "fb682ef1f2ecb3e6",
-    "e7970cc518daaa7c",
-    "29257665e4ca05d9",
-    "39d807f850d3acbf",
-    "54f2e353c83f0282",
-    "ffede21da52fe035",
-    "5016067119a59f01",
-    "7e65419101e6bf67",
-    "f641d55ef332b2e9",
-    "62e5752ee6e1c56d",
-    "6e8633958c2541b9",
-    "0bb3456f6211149e",
-    "795bbd6ea1e2bb20",
-    "c022c815fa653ee4",
-    "a207357ed6bd28ce",
-    "6d632fa8a3ea5a11",
-    "d093b5b9916eccc5",
-    "ea361a96bf4dec1f",
-    "c06945e5333e77d8",
-    "3aa9d40cd0dd77c7",
-    "21f87bb33e3a88be",
-    "6b7121f04db55ac8",
-    "0793fde3f18686b5",
-    "f1d03962e7b35925",
-    "72c46995a0b0fabe",
-    "43c9c5e57fa5afb8",
-    "3352c8fa8ee4dc69",
-    "df7dfc6677dd4d3a",
-    "25bb4caa1d29853a",
-    "9089ef0081864826",
-    "a8bcbe8eb603e5b8",
-    "28d9091b8d9b1c0c",
-    "cb02f0a261d98035",
-    "46549126d0f4dbbe",
-    "1d3f5b05901f3183",
-    "01b457835e8674f5",
-    "dc0fef485cd91773",
-    "ed29d355ebc82e04",
-    "0ba1946d44e1471a",
-    "ccbf4085bc00b509",
-    "e4377af095ac8595",
-    "05e2df52946af88b",
-    "78803cb562e0fe69",
-    "22258c616e021186",
-    "9d460881ade28db2",
-    "e6f92993c291d208",
-    "78222e38e65ff662",
-    "03b50a19b11a0e9f",
-    "2f05185541f0dd9b",
-    "a6cf0d8c387a4857",
-    "f0bd5a4bb53e748d",
-    "69e0b132ef83066d",
-    "75be98ac8817a0c7",
-    "5e4dc73ee7dd7c74",
-    "6f98be191a6b7e94",
-    "6a4623def0a6be70",
-    "939e763f858777e9",
-    "1c8b1c2c31329b9d",
-    "308cc8438bf96a9b",
-    "b749535e119e0f5a",
-    "3697cec9f94976a5",
-    "37684fa61573e285",
-    "09c06721c00e8614",
-    "95bd633a5b81af8e",
-    "b8d5c86bfdb47d5e",
-    "7a2e2f36e384efd3",
-    "7249f09a0c9e5c29",
-    "73631df02cd03274",
-    "97c9633f1c2bd8e8",
-    "2a370ef6edf639ef",
-    "16496d6913f10f5c",
-    "20db229d7c705935",
-    "8da2276c3398cbab",
-    "738e5cf449a3bb56",
-    "d7c5908b64df24cc",
-    "61aa65deeeb2836c",
-    "146c242a340832d4",
-    "2124e8f5f2162114",
-    "6c86ab9a55475cc6",
-    "4aad3cf22bc8b15c",
-    "f40cb6b343763bd4",
-    "bd26a87a60e5c9c4",
-    "12ee2607d708348f",
-    "e6e3b4b706789084",
-    "3670c3eb49550983",
-    "750882d8df99a8ec",
-    "ce06ef6e5bf6949d",
-    "410113c665b1fdbe",
-    "36c4c0d4d23fc83f",
-    "556e618f34236d23",
-    "31207eec8d769c18",
-    "a628385501b78172",
-    "bc0aae7241430c78",
-    "18c0e3b081f71376",
-    "831a9311663718b1",
-    "a0092e5e54015b75",
-    "08c1278fccbc3db2",
-    "8dfc85278ae1b326",
-    "10712fafe5d13c1f",
-    "99dc582f330c6acf",
-    "97cef1e78146d5b3",
-    "4534a547c6d3340f",
-    "998e0b4644d7286a",
-    "0181f906b00bebba",
-    "da69138065244ccc",
-    "f1bd0bfff7717dcc",
-    "69ac96d5eabde856",
-    "4725bb2bfd2619bf",
-    "b686c54354e88e42",
-    "63bb45668cb8149e",
-    "5f46772bdc432520",
-    "f76e706301086f0c",
-    "44e5198346aa6194",
-    "4397c3dfd69afe52",
-    "b2e390c67620ca38",
-    "c6ab921b3280d706",
-    "3772b92aad6749d1",
-    "95ae7699fa62f8be",
-    "222b81f0c30a4b61",
-    "555bc54637e31a2f",
-    "49fed132891f7354",
-    "e97f8d83ad00700f",
-    "0f55a956d69100d1",
     "05ae3ddf55054cd3",
-    "1149a50a2628ed6d",
-    "a698335640d2f0ca",
-    "d1f0c1309f33d647",
-    "b6890cca3a3b8bd3",
-    "2d8134992875b71c",
-    "556d1a2022f73260",
-    "25874784304b22ce",
-    "5192896203eece86",
-    "7c4d0f9029a84ed8",
-    "797951083a01bb6c",
-    "ccb48ac397883994",
-    "17d70f08fdcb6291",
-    "337cfcc219b4fd0e",
-    "2ac4aaf58e183260",
-    "222c817395f69d24",
-    "29dfc9a24b197dc2",
-    "36123f4b8ade5c38",
-    "c4fcbe5760dcfd8a",
-    "558d9eb611be40d7",
-    "2f1babd71eaf6ff8",
-    "fc42e49f0afc0b3c",
-    "8d0b576230ee07ef",
-    "4437b186018fb975",
-    "d9d3a21ac4e590d2",
-    "21b1f00cfbf27bca",
-    "329e98f2a1c2eaad",
-    "65b5f3fd3e903660",
-    "b3cab3128b6b5d11",
-    "7f70e382d9253885",
-    "e5963348347a36ee",
-    "691bc995c237be5d",
+    "e5ada2a47b84be2d",
+    "750882d8df99a8ec",
+    "f1f0b02b670e3ac0",
+    "c0cdc2fc51c74bdc",
+    "8dfc85278ae1b326",
     "af2a7632d842945f",
+    "1d3f5b05901f3183",
+    "89c86f2558278bca",
+    "2155842a97bbd2ce",
+    "e6e3b4b706789084",
+    "ce06ef6e5bf6949d",
+    "b2ff8e1cbea90a11",
+    "a207357ed6bd28ce",
+    "6dac5a4dbdddfacb",
+    "50af3da152590989",
+    "2aad03b6a52fcb62",
+    "5e405d45bf3af1e3",
+    "baabbb698a44e267",
+    "fd9058c4d7d9874e",
+    "bb6186be5e541b84",
+    "9b9c8df6f6e0d7d3",
+    "cc49d13223e54957",
+    "01f251c7eb67155f",
+    "63cbb94a39b7ff2b",
+    "34d1e9f01aadee1b",
+    "2f05185541f0dd9b",
+    "132b70ddfbb7124f",
+    "2ac4aaf58e183260",
+    "195d8e40a99f99cf",
+    "83bc28607498a8e0",
+    "93749bd8dee2913f",
+    "f08fc0228166b2d1",
+    "92702a7e43d2fd4b",
+    "b81337a6a4bf223c",
+    "b9795cd74811cdd0",
+    "079dca0344338b97",
+    "10fb06d3ec8b1f06",
+    "f3325b5bed4f5738",
+    "e949c33634a8daca",
+    "3fbf513bf2135b5a",
+    "963cc03b25cbd131",
+    "7c86034c742d671f",
+    "1a23e60264480a27",
+    "d1180195a027c898",
+    "d45dfa357b4e3a23",
+    "3bbdd18b42ce9dfd",
+    "ce38d68f142f6691",
+    "ca2f1b8712e3cbc1",
+    "c093a357186ed70b",
+    "986d4b92e7c237de",
+    "dc0fef485cd91773",
+    "36123f4b8ade5c38",
+    "222b81f0c30a4b61",
+    "006870013a1c8982",
+    "56bae7eb91fb8a1e",
+    "6f98be191a6b7e94",
+    "1e424e9025737bd6",
+    "353059dfcf5ba5ed",
+    "f1b5eded0be5c81d",
+    "b7ff55c2fe1d6b57",
+    "4b789356149ab921",
+    "806965515c317e4c",
     "6dcaac50d089ee66",
-    "103cee7f86574130",
-    "9e40c901f8ccd2c6",
+    "aa4059bc26a67aa5",
+    "c891fbdc171e4698",
+    "afd6f715bdb84dca",
+    "4928f8c2e6895c4e",
+    "a4856c3363c6c680",
+    "b6890cca3a3b8bd3",
+    "497b34037a877b8a",
+    "f43604a7f213e0a7",
+    "244cbd5397cd4e62",
+    "6936dd5f064690e4",
+    "4713b10e2b3dc96a",
+    "c5d0dad370474d9a",
+    "915283b3b647308e",
+    "2e77e9341108d950",
+    "2240d5798750a6f9",
+    "0de4e2e622a9e89b",
+    "4534a547c6d3340f",
+    "11954591ed18754a",
+    "067569158db95229",
+    "75be98ac8817a0c7",
+    "6c86ab9a55475cc6",
+    "2d38feee2ebec4b8",
+    "dfc235c4b84bc808",
+    "75f39b0a54892e99",
+    "64acb4519ac67806",
+    "b77f90e2c9ebdc40",
+    "94d74a96a7b66c5e",
+    "f93a74ee4db2c33a",
+    "a10c5358536f40ee",
+    "690f68c16ecc4a84",
+    "b3a82da4ee6fc0a2",
+    "0ff60d1d5290743b",
+    "b0c5f0af02a2aac0",
+    "2a370ef6edf639ef",
+    "a4514d444a20ad1f",
+    "4f88b39c05448f10",
+    "74dd1892ffbbe4b1",
+    "31020f7f531219e5",
+    "68b82367c551fc59",
+    "bb1b260bd463af42",
+    "20db229d7c705935",
+    "ab5935cab99f6807",
+    "e2d3a54e2c089ccb",
+    "3a276b2e6104e94d",
+    "40974b370c947c3b",
+    "3692879bdfc61885",
+    "4865a7664cfe04be",
+    "6766d48ad2353744",
+    "ffede21da52fe035",
+    "ce7f12d78b600526",
+    "48ea4977c1ce11bf",
+    "dd58e29d9465d025",
+    "e3b7f470eb123db0",
+    "bc0aae7241430c78",
+    "766b97158d57fbbf",
+    "553330fb65564038",
+    "a0092e5e54015b75",
+    "ae260495fc66a697",
+    "f3fda90c114044d7",
+    "fb1080ae671be969",
+    "b22885835b5ad1ad",
+    "28818257a7fb35d9",
+    "716ea4576135f4a8",
+    "d6b734a381c33b80",
+    "43a8704a3fadd06a",
+    "ad5550877e7eae6e",
+    "815ffa096be44bd5",
+    "bb9e4fc37644ff84",
+    "83e6fb21381c4f00",
+    "5651010e3534f672",
+    "4eaab1ad90c8523b",
+    "558d9eb611be40d7",
+    "66e6a4db36f0ace6",
+    "a867bf63591eea6b",
+    "dbd24cb927304f6e",
+    "f641d55ef332b2e9",
+    "e8d9b15cee8a4e9f",
+    "1c8b1c2c31329b9d",
+    "a67f61ff84cd3224",
+    "3a5506f958f60b89",
+    "4d0779383b321da9",
+    "b126c262f0cc271a",
+    "ca47554af7eca924",
+    "46e0c03e94a0fc74",
+    "8d2247e955c9f023",
+    "443f2a19e4f4855d",
+    "d7800bae17af2796",
+    "6328d73f63e33ccb",
+    "72cda157838004dc",
+    "fffd4c5413ad75f2",
+    "8c55a5cac3183e24",
+    "39d807f850d3acbf",
+    "ea761cfac74647d9",
+    "4968e81a91cada4f",
+    "03b4510922efca20",
+    "15c604bc56b2954f",
     "9fb2f907c1a65d65",
-    "6e954b63c70d91f4",
+    "5cb3952ea1b145b9",
+    "76b60a9906aa0ed1",
+    "8e1538cca0b5855d",
+    "340c5201273a69bd",
+    "c6ce0317db99ac27",
+    "dcd6fa3e4b9d8cc3",
+    "f1d05ce4e507d295",
+    "07c7b58f6595cde4",
+    "1faeee637ba82e0d",
+    "96005ea3b3d70b3a",
+    "6b7121f04db55ac8",
+    "25874784304b22ce",
+    "28d9091b8d9b1c0c",
+    "0fe9d71bd757991b",
+    "58426d518f849d01",
+    "a057f714365d172c",
+    "fb8562c8872d4db6",
+    "08d4974cb7326a00",
+    "c82a5794a80ca7c6",
+    "f2e068e900817909",
+    "3436d900b4ed47e4",
+    "b6002cc8256c5521",
+    "2d26e896556f26fe",
+    "e3c915d979b8cb65",
+    "ea361a96bf4dec1f",
+    "21b1f00cfbf27bca",
+    "413d94c050aabe51",
+    "30b261449fe377b8",
+    "4e427f1641529fb4",
+    "244130a5493e71f9",
+    "e97f8d83ad00700f",
+    "22258c616e021186",
+    "a4bd8e9e9eb7b7e6",
+    "e5963348347a36ee",
+    "9e40c901f8ccd2c6",
+    "103cee7f86574130",
+    "6a4623def0a6be70",
+    "2124e8f5f2162114",
+    "8bdbaaa67979e828",
+    "440261b314123940",
+    "ad52e91e7464a130",
+    "bb524eb14067fea8",
+    "e5c468577d752b51",
+    "fbe143692e7213ea",
+    "2c7e62c737d7d1e9",
+    "7dbb98d88ac61462",
+    "80a1f700ec266371",
+    "6e8633958c2541b9",
+    "556d1a2022f73260",
+    "c4fcbe5760dcfd8a",
+    "2f1babd71eaf6ff8",
+    "74b2fafd60bbb179",
+    "4e281f7ceebcc77c",
+    "906b97e256daf397",
+    "e6154fa00c77f383",
+    "69ac96d5eabde856",
+    "b6e64b11e0d430b3",
+    "6d3bd1b0562a49d4",
+    "9a7af1343647eb96",
+    "76e4fe0e7db16ed8",
+    "1920c699c010429d",
+    "433165d80a49799d",
+    "c6ab921b3280d706",
+    "bd362ada45065046",
+    "d43713a73e07cd72",
+    "43c9c5e57fa5afb8",
+    "21fe25bcdb5a4626",
+    "6da854ca6edae65f",
+    "6c861f0ef7603f33",
+    "36635f3bf738c0be",
+    "bd26a87a60e5c9c4",
+    "64cf46402ca4055f",
+    "091f2277a9110797",
+    "4798b4d42c4179f4",
+    "ed29d355ebc82e04",
+    "44d0e04c7a813575",
+    "9efa4cf1fcd8f3c8",
+    "09b86322847d56d4",
+    "01b457835e8674f5",
+    "f63007e9aeb26947",
+    "be7fdf297233d6dd",
+    "1bf930912849b324",
+    "5510b4f8ceb47e5a",
+    "7c4d0f9029a84ed8",
+    "8d0b576230ee07ef",
+    "188c86f0b2cb0505",
+    "210df86b6ffe8081",
+    "aba63ac8afd433ad",
+    "c022c815fa653ee4",
+    "6b33c489fe9def43",
+    "a9273a98ba086a41",
+    "93ad099eeccfdd7f",
+    "5f42cbf529ba57cf",
+    "a939e465017dae3a",
+    "5d13f3ad896d47a3",
+    "7249f09a0c9e5c29",
     "1108a49aa689082f",
+    "4fd987f74729c644",
+    "0181f906b00bebba",
+    "e69921bf36f1070d",
+    "60628da7418e695f",
+    "761d7e8814e95c07",
+    "72c46995a0b0fabe",
+    "a628385501b78172",
+    "78222e38e65ff662",
+    "e6ee2592dc3b6a7c",
+    "6e0712171b35c916",
+    "b26db08176e53d19",
+    "f1d03962e7b35925",
+    "e7970cc518daaa7c",
+    "9089ef0081864826",
+    "32702ea5b67d1cc0",
+    "07abb9bbbefebf85",
+    "e2efa9d9db2abbed",
+    "0890926b4eaaab27",
+    "6e954b63c70d91f4",
+    "a698335640d2f0ca",
+    "58f60fc80d24d7da",
+    "b2e390c67620ca38",
+    "85542797517af403",
+    "d737edf798b9e96a",
+    "dea75d6d4325a45b",
+    "b5a3c265e5af9126",
+    "13928de1af0e1d7a",
+    "97cef1e78146d5b3",
+    "414f6e4fd3be206d",
+    "580304f8134d8afc",
+    "40cdd5cab5a0c974",
+    "29dfc9a24b197dc2",
+    "fc6905bb8a9b1b2b",
+    "3352c8fa8ee4dc69",
+    "db8c1152d08a12a2",
+    "37783ecfd9a3d6be",
+    "5dea5fdcaa5103fa",
+    "3aa9d40cd0dd77c7",
+    "07275272f6070fd6",
+    "6400e5b8ed085375",
+    "fd1b77af915ffb79",
+    "3d69cd7f2e65e6f6",
+    "b1a41349e7757666",
+    "d411b6a155a7ab0c",
+    "05e2df52946af88b",
+    "d6273f0ff90a65d7",
+    "ca636786fb1cab7f",
+    "71da6259bf0a2c99",
+    "60e795221f501107",
+    "c462483b1e926cfe",
+    "f1bd0bfff7717dcc",
+    "a99a4191ce95c9a3",
+    "18f22785a5e0d216",
+    "08c1278fccbc3db2",
+    "dd91e6774ee3b065",
+    "64d69adc3e03ff00",
+    "ce05b1bc3f559ee4",
+    "410113c665b1fdbe",
+    "86b94ae09d931d5c",
+    "64efbd3eecb55d92",
+    "afc8206d6b7d4ff0",
+    "224e9c930de53ad7",
+    "6d632fa8a3ea5a11",
+    "bb40e0d1be23c308",
+    "03b50a19b11a0e9f",
+    "61aa65deeeb2836c",
+    "31207eec8d769c18",
+    "a18cf5abf7808ce5",
+    "200ff9c5fb31b25d",
+    "35f3440de6bf7493",
+    "55c87bb364019ad6",
+    "44e5198346aa6194",
+    "fb3bfebdc9215416",
+    "5ea974bdf384d86c",
+    "0b1d6f72ba649b11",
+    "0e6a9df919939af0",
+    "af6b108ac04f7b98",
+    "9a52dcd3e160fd7d",
+    "13a7634075fedbdd",
+    "49fed132891f7354",
+    "a395a1abddc3304d",
+    "dba1b16fe2ff92af",
+    "0e27d715e02bb725",
+    "21f87bb33e3a88be",
+    "adcf87852f4512de",
+    "1d2a17d7efdd4b73",
+    "89bdd3a8d00bf9dd",
+    "8cc826546bbf2d6f",
+    "0bb3456f6211149e",
+    "5e7afad420a4d9a3",
+    "68c62b2730573bcf",
+    "ce476ffb1d6db82d",
+    "8d37f96dbc18b7ab",
+    "97c9633f1c2bd8e8",
+    "25d191a58d605f9a",
+    "8fe713235bfe0ab6",
+    "a18c499fb58e9dcd",
+    "e975ca9970408716",
+    "ce5333fa12af9d80",
+    "120bac82ccc4b6f7",
+    "a57bd5dd474c0d6e",
+    "df7dfc6677dd4d3a",
+    "2f7071999c5d8b72",
+    "0cd4d02faaabf4f9",
+    "f3d294ffd4ae7da4",
+    "1ac78770ba3b1bf1",
+    "a6cf0d8c387a4857",
+    "99dc582f330c6acf",
+    "38f5a0adf567e508",
+    "7a41df7ff0510eae",
+    "222c817395f69d24",
+    "821d368048f8b5e0",
+    "53e86b0047f66c6a",
+    "a3bbfa9654054aac",
+    "2b4201de6e243574",
+    "691bc995c237be5d",
+    "29257665e4ca05d9",
+    "c26ea33178f8ec55",
+    "c1924fba55e80e99",
+    "1b5f95ace556f058",
+    "80dc15715aafa29a",
+    "e95f91bae64e8f56",
+    "bfcc2cc1a626bbd0",
+    "939e763f858777e9",
+    "9c9eb1c303c2b7fd",
+    "d42d83f4d935dda5",
+    "a5161bc6985f3281",
+    "d28718d2f5819b55",
+    "9be4f643d3351bd6",
+    "dbc56cfd6da6331b",
+    "2d8134992875b71c",
+    "2070bf1aee832f08",
+    "0c215d14b5a4d973",
+    "998e0b4644d7286a",
+    "5f6ff4d9a2d001be",
+    "4e6c6a7f4b5a728e",
+    "facace5ca605f36e",
+    "62e5752ee6e1c56d",
+    "66ae6157e449dd0a",
+    "8da2276c3398cbab",
+    "31412ef0c7b49a78",
+    "f7d92c8731c61e91",
+    "09c06721c00e8614",
+    "d9d3a21ac4e590d2",
+    "673715ef07aa9168",
+    "8d797d6e042e050e",
+    "36225c4ba0637743",
+    "b537c5e44e7cc07e",
+    "677dad85869ede51",
+    "2c96e4922a92bfd9",
+    "3e40effb56ff51ed",
+    "f3bd4a73bd089687",
+    "c9a3c637fbfbd6d8",
+    "72f32cef9e30526b",
+    "b108dab191fed9ca",
+    "46549126d0f4dbbe",
+    "d09c5817c8427102",
+    "1fb6dc355b71834d",
+    "922e3481ab91f2c2",
+    "78c998f3a50b495a",
+    "44fc8f8ede82e56f",
+    "c06945e5333e77d8",
+    "17d70f08fdcb6291",
+    "b8d5c86bfdb47d5e",
+    "5ad4d9b730f706ea",
+    "5e4dc73ee7dd7c74",
+    "4d60458897033e21",
+    "0ba1946d44e1471a",
+    "8021a49699dbd78c",
+    "5c685310eb49d4c0",
+    "337cfcc219b4fd0e",
+    "dc2688051cfbfc4c",
+    "633ed1ef5dfb7193",
+    "c730a8ac333828e8",
+    "5192896203eece86",
+    "831a9311663718b1",
+    "54f2730dd2070e8e",
+    "9d460881ade28db2",
+    "65ecf3dc4e094c9a",
+    "7e365d36a258758c",
+    "b686c54354e88e42",
+    "bfe3c79820243433",
+    "4aad3cf22bc8b15c",
+    "722f7ba394e41fde",
+    "32a035db7915e6be",
+    "58928dfa700a5467",
+    "738e5cf449a3bb56",
+    "77edabe32888c125",
+    "556e618f34236d23",
+    "fcec411784243552",
+    "a83544541c03ad43",
+    "25bb4caa1d29853a",
+    "bc8bd028d4e04987",
+    "72e3aea33cd05100",
+    "fdbebe96233daed5",
+    "a2c0e7c2ef26489b",
+    "f9adadbc94802db8",
+    "d62879ab84114c8f",
+    "259ad5f732edc533",
+    "211b6d7c62e0a76c",
+    "b5276e0bfdea29ca",
+    "b3423f4fbaa9751a",
+    "f0bd5a4bb53e748d",
+    "11e0938fb9bbdd94",
+    "f0830e1f614b7a11",
+    "d7c5908b64df24cc",
+    "4c001cbdcc412d9d",
+    "289517d3bd4fd069",
+    "7c9e0be8a42e9f30",
+    "aff04db22876475f",
+    "b1d8f54ddf3652c4",
+    "ecdb7cc9f1cc6c69",
+    "060ab82be076aea9",
+    "146c242a340832d4",
+    "893a37391bd4ea8b",
+    "0793fde3f18686b5",
+    "ebf4abe8d0136533",
+    "9df3ce7814181b70",
+    "3f34fa49b4e3de80",
+    "4819c611f2351266",
+    "7ff70c9063179049",
+    "bec2bf23e1942d68",
+    "7aeaf66994e6c958",
+    "241b49bb0f6d956b",
+    "ffbc67254cf8bb92",
+    "d0e6dfd31d120fed",
+    "35690f6dd935ae8c",
+    "fb682ef1f2ecb3e6",
+    "9d7b97c48a0680c8",
+    "5cc6155dc80f64a4",
+    "5f46772bdc432520",
+    "3ca97afd490d6f82",
+    "fc42e49f0afc0b3c",
+    "4694a6ac147a6474",
+    "e80ba0c015d2141b",
+    "69e0b132ef83066d",
+    "4076b67a1b56971d",
+    "68203ad8eb35995d",
+    "bb0e85d31fdb38ed",
+    "18c0e3b081f71376",
+    "f6f366bb93625d9f",
+    "e7bdcbe813d114e7",
+    "353279d565398cb2",
+    "4171c3eafc37d380",
+    "f40cb6b343763bd4",
+    "670fd7c8dd969fc4",
+    "eabd0d39c7f3aa36",
+    "e5ea14218d5f8398",
+    "77eed77762b183c0",
+    "c68959a076170f6b",
+    "2030a2d35a992c8e",
+    "3670c3eb49550983",
+    "ccbf4085bc00b509",
+    "81f28eae3027b53e",
+    "0d7a8cdcf3d2f9bb",
+    "7f70e382d9253885",
+    "43d6127adef4fe64",
+    "fb40314cc1c08c01",
+    "44c157ca1e4916c6",
+    "10712fafe5d13c1f",
+    "36c7ee3f78aeb77f",
+    "a74789f66b0b2a36",
+    "7828a2a45538dc26",
+    "da69138065244ccc",
+    "797951083a01bb6c",
+    "78803cb562e0fe69",
+    "1dfe0fd531e11336",
+    "2a69e82a1b6b0f76",
+    "65b5f3fd3e903660",
+    "2f8fa10ee7187e32",
+    "7ea7573eed08d4d1",
+    "dfed9953938c02e6",
+    "20f7fd06373b4fd4",
+    "3b9870865aff3f23",
+    "31d74494456b4d4a",
+    "f19c6adcc75c04fe",
+    "e1da9e221d726197",
+    "301d581ece3a7569",
     "bd787ab5345c7190",
     "d9b169932c596e78",
-    "aff04db22876475f",
-    "4b13243f51181e0b",
-    "03b4510922efca20",
-    "259ad5f732edc533",
-    "200ff9c5fb31b25d",
-    "c730a8ac333828e8",
-    "94ea3e4fc6c25a2c",
-    "b9795cd74811cdd0",
-    "289517d3bd4fd069",
-    "31020f7f531219e5",
-    "b5276e0bfdea29ca",
-    "3fbf513bf2135b5a",
-    "dcd6fa3e4b9d8cc3",
-    "93ad099eeccfdd7f",
-    "e9924f698ae58539",
-    "9c9eb1c303c2b7fd",
-    "ffbc67254cf8bb92",
-    "3a276b2e6104e94d",
-    "0e27d715e02bb725",
-    "58f60fc80d24d7da",
-    "ce5333fa12af9d80",
-    "633ed1ef5dfb7193",
-    "2d38feee2ebec4b8",
-    "78c998f3a50b495a",
-    "8715cad7f84237f7",
-    "670fd7c8dd969fc4",
-    "fffd4c5413ad75f2",
-    "09b86322847d56d4",
-    "02c8ce5e44658fe6",
-    "2070bf1aee832f08",
-    "194353e48bc26aef",
-    "f99300cb9734337a",
-    "948a5b85da264cbb",
-    "fc6905bb8a9b1b2b",
-    "429388edfed6a8e2",
-    "0ff60d1d5290743b",
-    "75f39b0a54892e99",
-    "0cd4d02faaabf4f9",
-    "8bdbaaa67979e828",
-    "4928f8c2e6895c4e",
-    "cc49d13223e54957",
-    "e5c468577d752b51",
-    "359c642d979619dd",
-    "68c62b2730573bcf",
-    "f3bd4a73bd089687",
-    "83e6fb21381c4f00",
-    "6c861f0ef7603f33",
-    "b537c5e44e7cc07e",
-    "68d7c7a57cbdb6c9",
-    "9efa4cf1fcd8f3c8",
-    "b889abdfcce084e5",
-    "722f7ba394e41fde",
-    "a3bbfa9654054aac",
-    "18f22785a5e0d216",
-    "64efbd3eecb55d92",
-    "f43604a7f213e0a7",
-    "3a5506f958f60b89",
-    "e7bdcbe813d114e7",
-    "46e0c03e94a0fc74",
-    "340c5201273a69bd",
-    "13928de1af0e1d7a",
-    "922e3481ab91f2c2",
-    "c6ce0317db99ac27",
-    "1bf930912849b324",
-    "244cbd5397cd4e62",
-    "f6f366bb93625d9f",
-    "ec3dd5a95f6cde40",
-    "08d4974cb7326a00",
-    "2030a2d35a992c8e",
-    "f4d67bfba2bd5d1b",
-    "c26ea33178f8ec55",
-    "32702ea5b67d1cc0",
-    "0c2a8fb600b22ed2",
-    "7c86034c742d671f",
-    "ebf4abe8d0136533",
-    "f1d05ce4e507d295",
-    "40974b370c947c3b",
-    "65ecf3dc4e094c9a",
-    "ce38d68f142f6691",
-    "b6002cc8256c5521",
-    "db8dbfd93cd7db4f",
-    "60e795221f501107",
-    "413d94c050aabe51",
-    "ad5550877e7eae6e",
-    "bc8bd028d4e04987",
-    "9a52dcd3e160fd7d",
-    "c462483b1e926cfe",
-    "dc2688051cfbfc4c",
-    "e69921bf36f1070d",
-    "986d4b92e7c237de",
-    "f3325b5bed4f5738",
-    "32a035db7915e6be",
-    "8d2247e955c9f023",
-    "211b6d7c62e0a76c",
-    "07abb9bbbefebf85",
-    "16a221fbb30c5602",
-    "1a23e60264480a27",
-    "6bc5a487721797a9",
-    "e95f91bae64e8f56",
-    "766b97158d57fbbf",
-    "4713b10e2b3dc96a",
-    "5e7afad420a4d9a3",
-    "c1924fba55e80e99",
-    "821d368048f8b5e0",
-    "224e9c930de53ad7",
-    "36635f3bf738c0be",
-    "fcec411784243552",
-    "6d2ff89990e9f463",
-    "94d74a96a7b66c5e",
-    "b126c262f0cc271a",
-    "a57bd5dd474c0d6e",
-    "dbd24cb927304f6e",
-    "e3c915d979b8cb65",
-    "b3a82da4ee6fc0a2",
-    "8fe713235bfe0ab6",
-    "1ac78770ba3b1bf1",
-    "f86f3d01e9d647e0",
-    "1623f49e5f39a0cb",
-    "d6273f0ff90a65d7",
-    "81ca8cb71d0dc98e",
-    "5ea974bdf384d86c",
-    "28818257a7fb35d9",
-    "fd1b77af915ffb79",
-    "1e424e9025737bd6",
-    "ca2f1b8712e3cbc1",
-    "ca636786fb1cab7f",
-    "4eaab1ad90c8523b",
-    "6d3bd1b0562a49d4",
-    "56bae7eb91fb8a1e",
-    "815ffa096be44bd5",
-    "d0e6dfd31d120fed",
-    "5cb3952ea1b145b9",
-    "2739acf406f4ddd7",
-    "699003bedea11b78",
-    "baabbb698a44e267",
-    "48e65e9d1e949570",
-    "353059dfcf5ba5ed",
-    "7b062c95ba334a03",
-    "b1a41349e7757666",
-    "76e4fe0e7db16ed8",
-    "4865a7664cfe04be",
-    "2f7071999c5d8b72",
-    "421b02a73918522d",
-    "906b97e256daf397",
-    "f0830e1f614b7a11",
-    "ce05b1bc3f559ee4",
-    "72f32cef9e30526b",
-    "72e3aea33cd05100",
-    "b7ff55c2fe1d6b57",
-    "4c001cbdcc412d9d",
-    "195d8e40a99f99cf",
-    "45c18755444a0b6f",
-    "44d0e04c7a813575",
-    "6766d48ad2353744",
-    "afd6f715bdb84dca",
-    "fbe143692e7213ea",
-    "bec2bf23e1942d68",
-    "e6ee2592dc3b6a7c",
-    "77edabe32888c125",
-    "6875b75fed8734a7",
-    "11e0938fb9bbdd94",
-    "915283b3b647308e",
-    "60628da7418e695f",
-    "66a48d540a27fc54",
-    "dbc56cfd6da6331b",
-    "07b0037b31ca2d01",
-    "a867bf63591eea6b",
-    "66ae6157e449dd0a",
-    "e480b3b9c31fb872",
-    "f19c6adcc75c04fe",
-    "b5a3c265e5af9126",
-    "f8ece6251f3dd0ee",
-    "9a7af1343647eb96",
-    "55c87bb364019ad6",
-    "8d797d6e042e050e",
-    "a74789f66b0b2a36",
-    "dd91e6774ee3b065",
-    "35eccfa63c20176d",
-    "5cc6155dc80f64a4",
-    "d6b734a381c33b80",
-    "a5161bc6985f3281",
-    "c5d0dad370474d9a",
-    "35f3440de6bf7493",
-    "f2e068e900817909",
-    "f1f0b02b670e3ac0",
-    "6b33c489fe9def43",
-    "d28718d2f5819b55",
-    "a4514d444a20ad1f",
-    "68203ad8eb35995d",
-    "580304f8134d8afc",
-    "53e86b0047f66c6a",
-    "bb0e85d31fdb38ed",
-    "66e6a4db36f0ace6",
-    "5a10261c7efcc490",
-    "bb9e4fc37644ff84",
-    "a113e7210e1dcf5b",
-    "ea761cfac74647d9",
-    "b22885835b5ad1ad",
-    "e7e16e17d7a53fd4",
-    "80dc15715aafa29a",
-    "fd9058c4d7d9874e",
-    "77eed77762b183c0",
-    "3e40effb56ff51ed",
-    "8021a49699dbd78c",
-    "9b1c1e3f5b2daca7",
-    "9df3ce7814181b70",
-    "af6b108ac04f7b98",
-    "afc8206d6b7d4ff0",
-    "43a8704a3fadd06a",
-    "2f5ea26319faa927",
-    "3ac070c782251533",
-    "c68959a076170f6b",
-    "ce476ffb1d6db82d",
-    "f63007e9aeb26947",
-    "36225c4ba0637743",
-    "079dca0344338b97",
-    "e949c33634a8daca",
-    "e2efa9d9db2abbed",
-    "4044a48c09aab248",
-    "74dd1892ffbbe4b1",
-    "e5ea14218d5f8398",
-    "b108dab191fed9ca",
-    "31d74494456b4d4a",
-    "38f5a0adf567e508",
-    "060ab82be076aea9",
-    "64d69adc3e03ff00",
-    "443f2a19e4f4855d",
-    "4819c611f2351266",
     "2b862bad54d11c8b",
-    "f3fda90c114044d7",
+    "02c8ce5e44658fe6",
     "eaae20266ca7eaea",
-    "b0c5f0af02a2aac0",
-    "c5e027e7d3c7d18a",
-    "89c86f2558278bca",
-    "76b60a9906aa0ed1",
-    "85542797517af403",
-    "c17a9724909b1202",
-    "4d0779383b321da9",
-    "13a7634075fedbdd",
-    "893a37391bd4ea8b",
-    "0fe9d71bd757991b",
-    "0d7a8cdcf3d2f9bb",
-    "6dac5a4dbdddfacb",
-    "a2c0e7c2ef26489b",
+    "54f2e353c83f0282",
+    "8715cad7f84237f7",
+    "b3cab3128b6b5d11",
+    "f99300cb9734337a",
+    "308cc8438bf96a9b",
+    "e480b3b9c31fb872",
+    "cb02f0a261d98035",
+    "2f5ea26319faa927",
+    "f86f3d01e9d647e0",
+    "bafe4c34b562250a",
+    "52246875e46fa796",
+    "35eccfa63c20176d",
+    "5d1db5930fa40ad4",
+    "d1f0c1309f33d647",
+    "555bc54637e31a2f",
+    "f76e706301086f0c",
+    "9b1c1e3f5b2daca7",
     "3fb6a2e01ea2466a",
-    "1fb6dc355b71834d",
-    "bb6186be5e541b84",
-    "bb1b260bd463af42",
-    "1faeee637ba82e0d",
-    "806965515c317e4c",
-    "1d2a17d7efdd4b73",
-    "eabd0d39c7f3aa36",
-    "b9253045c1e0a7a1"
+    "e9924f698ae58539",
+    "bb6b5f41024eb9e1",
+    "87d5c2286c4d3ddb",
+    "795bbd6ea1e2bb20",
+    "b9253045c1e0a7a1",
+    "4397c3dfd69afe52",
+    "cfbb85f4505ccb41",
+    "a8bcbe8eb603e5b8",
+    "ccb143036847162a",
+    "e6f92993c291d208",
+    "73631df02cd03274",
+    "c17a9724909b1202",
+    "b749535e119e0f5a",
+    "63bb45668cb8149e",
+    "a7d53eade3b319f6",
+    "b889abdfcce084e5",
+    "ccb48ac397883994",
+    "36c4c0d4d23fc83f",
+    "e5c2be9a89f09a30",
+    "0f55a956d69100d1",
+    "95ae7699fa62f8be",
+    "429388edfed6a8e2",
+    "f8ece6251f3dd0ee",
+    "95bd633a5b81af8e",
+    "a113e7210e1dcf5b",
+    "4044a48c09aab248",
+    "66a48d540a27fc54",
+    "f4d67bfba2bd5d1b",
+    "39b40660a0bca439",
+    "3e60a17a6a69a7c1",
+    "7b062c95ba334a03",
+    "359c642d979619dd",
+    "7e865edcd1a8ca36",
+    "699003bedea11b78",
+    "53c9b38377128659",
+    "81ca8cb71d0dc98e",
+    "476ebae90c9fa601",
+    "0c2a8fb600b22ed2",
+    "329e98f2a1c2eaad",
+    "7a7c9b38cae00386",
+    "925edb445f10ebb0",
+    "7e65419101e6bf67",
+    "194353e48bc26aef",
+    "68d7c7a57cbdb6c9",
+    "16496d6913f10f5c",
+    "4437b186018fb975",
+    "8b3a851273083bda",
+    "7a2e2f36e384efd3",
+    "ad695e9204054150",
+    "16a221fbb30c5602",
+    "e7e16e17d7a53fd4",
+    "3ac070c782251533",
+    "94ea3e4fc6c25a2c",
+    "244bcdea956832ee",
+    "b0c41297b6b6984a",
+    "3772b92aad6749d1",
+    "45c18755444a0b6f",
+    "a5c98373fd48555f",
+    "07b0037b31ca2d01",
+    "636cfb4ef6ca7e6d",
+    "b5a7de0b7d39f17d",
+    "48e65e9d1e949570",
+    "2739acf406f4ddd7",
+    "45edc1acc7e41d43",
+    "12ee2607d708348f",
+    "f8f855453b2d492b",
+    "95b49ed3f7b3c2ae",
+    "6d2ff89990e9f463",
+    "5016067119a59f01",
+    "4725bb2bfd2619bf",
+    "d093b5b9916eccc5",
+    "948a5b85da264cbb",
+    "1623f49e5f39a0cb",
+    "ec3dd5a95f6cde40",
+    "5a10261c7efcc490",
+    "3697cec9f94976a5",
+    "1149a50a2628ed6d",
+    "dac3268567c23fef",
+    "e4377af095ac8595",
+    "762b8bc16d448f3a",
+    "4b13243f51181e0b",
+    "db8dbfd93cd7db4f",
+    "c5e027e7d3c7d18a",
+    "6875b75fed8734a7",
+    "6bc5a487721797a9",
+    "421b02a73918522d",
+    "68a511e5eb424c9a",
+    "37684fa61573e285",
+    "b435dd93eb79e279",
+    "abbe542de1a04fb3"
   ],
   "price_history": {
     "dj-1601-tt-linen": [
-      {
-        "date": "2026-12-11",
-        "price": 4750.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1967-rolex-datejust-ref-1601-brushed-silver-doorstop-dial"
-      },
-      {
-        "date": "2026-12-11",
-        "price": 7850.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/unpolished-1991-rolex-two-tone-oysterquartz-datejust-ref-17013-champagne-tropical-dial"
-      },
-      {
-        "date": "2026-12-11",
-        "price": 21500.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/unpolished-1979-rolex-datejust-18k-yg-ref-16018-blue-tropical-dial"
-      },
-      {
-        "date": "2026-12-11",
-        "price": 4650.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1973-rolex-datejust-ref-1601-silver-sigma-dial-3"
-      },
-      {
-        "date": "2026-12-11",
-        "price": 15500.0,
-        "source": "Matthew Bain",
-        "url": "https://www.matthewbaininc.com/product-page/rolex-yellow-gold-ovetone-datejust-ref-6105"
-      },
-      {
-        "date": "2026-12-11",
-        "price": 24850.0,
-        "source": "Tropical Watch",
-        "url": "https://tropicalwatch.com/watches/1986-rolex-18k-yg-datejust-16018-havana-brown-dial/rr2d"
-      },
-      {
-        "date": "2026-12-11",
-        "price": 5650.0,
-        "source": "Wanna Buy A Watch?",
-        "url": "https://wannabuyawatch.com/product/rolex-datejust-ref-1601-ss-14k-wg-fat-boy-circa-1970/"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 259.0,
-        "source": "Oldtimer",
-        "url": "https://oldtimer.watch/products/1991-pulsar-blue-dial-day-date-new-old-stock"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 149.0,
-        "source": "Oldtimer",
-        "url": "https://oldtimer.watch/products/1987-seiko-mini-black-dial-jubilee-prez"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 289.0,
-        "source": "Oldtimer",
-        "url": "https://oldtimer.watch/products/1995-seiko-golden-buckley-dial-jubilee-prez"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 329.0,
-        "source": "Oldtimer",
-        "url": "https://oldtimer.watch/products/1994-seiko-black-dial-steel-jubilee-prez"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 259.0,
-        "source": "Oldtimer",
-        "url": "https://oldtimer.watch/products/1993-seiko-silver-two-toned-jubilee-prez"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 329.0,
-        "source": "Oldtimer",
-        "url": "https://oldtimer.watch/products/1991-seiko-sq-two-toned-sunray-blue-jubilee-prez"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 329.0,
-        "source": "Oldtimer",
-        "url": "https://oldtimer.watch/products/1988-seiko-sq-blue-sunray-jubilee-prez"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 329.0,
-        "source": "Oldtimer",
-        "url": "https://oldtimer.watch/products/1988-seiko-sq-gilt-jubilee-prez-1"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 7500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1988-rolex-lady-datejust-69173-steel-18k-yellow-gold-champagne-roman"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 8000.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1997-rolex-lady-datejust-69173-steel-18k-yellow-gold-white-roman-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 7850.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1993-rolex-lady-datejust-69173-steel-18k-yellow-gold-blue-sunburst-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 7200.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1990-rolex-lady-datejust-69173-steel-18k-yellow-gold-champagne-tapestry"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 7500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1986-rolex-lady-datejust-69173-steel-18k-yellow-gold-champagne-roman"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 9500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1991-rolex-datejust-16233-steel-18k-yellow-gold-mocha-starburst-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 8750.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1988-rolex-datejust-16233-steel-18k-yellow-gold-champagne-linen-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 7500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1991-rolex-lady-datejust-69173-steel-18k-yellow-gold-champagne-tapestry"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 5450.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1972-rolex-datejust-1601-18k-yellow-gold-steel-champagne-pie-pan-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 7500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1969-rolex-datejust-1601-stainless-steel-18k-rose-gold-white-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 8650.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1991-rolex-datejust-16233-steel-18k-yellow-gold-champagne-diamond-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 6650.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1996-rolex-lady-datejust-69173-two-tone-champagne-sunburst-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 6500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1978-rolex-datejust-16013-steel-18k-yellow-gold-champagne-diamond"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 8000.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1988-rolex-datejust-16013-two-tone-champagne-diamond-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 16500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1964-rolex-datejust-1601-18k-yellow-gold-mocha-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 11750.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/2011-rolex-datejust-116233-two-tone-steel-18k-yellow-gold-silver-sunburst-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 32500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1990-rolex-lady-datejust-69288-18k-yg-roman-obsidian-stone-dial-diamond-bark-bezel"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 35000.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1996-rolex-lady-datejust-69178-18k-yellow-gold-cachalong-stone-diamond-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 6850.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1989-rolex-lady-datejust-69173-two-tone-champagne-tapestry-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 7500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1989-rolex-lady-datejust-69173-two-tone-champagne-sunburst-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 6500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1989-rolex-datejust-16233-two-tone-champagne-anniversary-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 7500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1989-rolex-lady-datejust-69173-two-tone-champagne-linen-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 7500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1990-rolex-lady-datejust-69173-two-tone-champagne-roman-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 8650.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1988-rolex-datejust-16013-two-tone-champagne-roman-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 8500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1988-rolex-datejust-16233-two-tone-champagne-sunburst-arabic-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 6850.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1981-rolex-datejust-16014-stainless-steel-silver-linen-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 5850.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1987-rolex-datejust-16013-two-tone-champagne-tapestry-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 5250.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1973-rolex-datejust-1601-two-tone-silver-sunburst-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 19500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1985-rolex-lady-datejust-69178-18k-yellow-gold-onyx-stone-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 7650.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/2001-rolex-lady-datejust-79173-two-tone-white-pyramid-roman-automatic"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 10550.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1987-rolex-16013-18k-st-datejust-with-jubilee-bracelet-tiffany-co-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 5350.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1991-rolex-18k-st-datejust-computer-dial-jubilee-bracelet-rolex-service-card"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 4960.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1983-rolex-16014-datejust-silver-linen-dial-w-creamy-lume-markers-and-hands"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 3450.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1970-rolex-1601-datejust-silver-stick-pan-pie-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 4250.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1975-rolex-1601-datejust-silver-linen-dial-beautiful-creamy-hands-lume-plots-all-intact-w-jubilee-bracelet"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 3650.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1969-rolex-1601-datejust-silver-stick-dial-18k-fluted-bezel-folded-jubilee-bracelet"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 4850.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1978-rolex-36mm-datejust-model-16014-gray-linen-swiss-only-dial-jubilee-bracelet"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 4350.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1973-rolex-datejust-1601-blue-pie-pan-dial-18k-fluted-bezel-folded-jubilee-bracelet-ebay-guarantee-card"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 6250.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1971-rolex-datejust-1601-blue-dial-creamy-tritium-markers-jubilee-bracelet"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 4350.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1970-rolex-datejust-ref-1601-silver-dial-3"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 4500.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1969-rolex-datejust-ref-1601-silver-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 15000.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1974-rolex-datejust-ref-1601-grey-ghost-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 4950.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1971-rolex-datejust-ref-1601-grey-linen-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 8850.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/2000-rolex-two-tone-oysterquartz-datejust-ref-17013b-silver-dial-w-box-papers"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 240000.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1978-rolex-datejust-18k-wg-ref-1601-lapis-lazuli-stone-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 5650.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1971-rolex-datejust-ref-1601-grey-dial-3"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 6500.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1981-rolex-two-tone-datejust-ref-16013-white-buckley-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 52000.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1980-rolex-datejust-18k-yg-ref-16018-onyx-stone-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 5150.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1985-rolex-datejust-ref-16014-silver-dial-2"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 4950.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1970-rolex-datejust-ref-1601-silver-linen-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 4575.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1979-rolex-datejust-ref-16014-silver-dial-w-vivid-patina"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 4950.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1972-rolex-datejust-ref-1601-silver-wide-boy-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 4500.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1971-rolex-two-tone-datejust-ref-1601-non-luminous-champagne-wide-boy-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 4750.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1967-rolex-datejust-ref-1601-brushed-silver-doorstop-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 7850.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/unpolished-1991-rolex-two-tone-oysterquartz-datejust-ref-17013-champagne-tropical-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 21500.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/unpolished-1979-rolex-datejust-18k-yg-ref-16018-blue-tropical-dial"
-      },
-      {
-        "date": "2026-12-12",
-        "price": 4650.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1973-rolex-datejust-ref-1601-silver-sigma-dial-3"
-      },
       {
         "date": "2026-12-12",
         "price": 15500.0,
@@ -3650,196 +3219,442 @@
         "price": 6950.0,
         "source": "Wanna Buy A Watch?",
         "url": "https://wannabuyawatch.com/product/rolex-datejust-ref-1601-ss-14k-wg-milled-bezel-circa-1962/"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 259.0,
+        "source": "Oldtimer",
+        "url": "https://oldtimer.watch/products/1991-pulsar-blue-dial-day-date-new-old-stock"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 149.0,
+        "source": "Oldtimer",
+        "url": "https://oldtimer.watch/products/1987-seiko-mini-black-dial-jubilee-prez"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 289.0,
+        "source": "Oldtimer",
+        "url": "https://oldtimer.watch/products/1995-seiko-golden-buckley-dial-jubilee-prez"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 329.0,
+        "source": "Oldtimer",
+        "url": "https://oldtimer.watch/products/1994-seiko-black-dial-steel-jubilee-prez"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 259.0,
+        "source": "Oldtimer",
+        "url": "https://oldtimer.watch/products/1993-seiko-silver-two-toned-jubilee-prez"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 329.0,
+        "source": "Oldtimer",
+        "url": "https://oldtimer.watch/products/1991-seiko-sq-two-toned-sunray-blue-jubilee-prez"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 329.0,
+        "source": "Oldtimer",
+        "url": "https://oldtimer.watch/products/1988-seiko-sq-blue-sunray-jubilee-prez"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 329.0,
+        "source": "Oldtimer",
+        "url": "https://oldtimer.watch/products/1988-seiko-sq-gilt-jubilee-prez-1"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 12850.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1961-rolex-datejust-1601-18k-yellow-gold-champagne-linen-stick-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7000.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1973-rolex-datejust-1601-stainless-steel-18k-rose-gold-blue-stick-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 21500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1978-rolex-lady-datejust-6917-18k-yellow-gold-tiger-eye-stone-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6150.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1988-rolex-datejust-16013-stainless-steel-18k-yg-lemon-roman-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5750.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1975-rolex-datejust-1601-steel-18k-white-gold-fluted-bezel-white-stick"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1971-rolex-datejust-1601-stainless-steel-18k-wg-silver-wide-boy-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8750.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1979-rolex-datejust-16013-steel-18k-yg-fluted-bezel-blue-stick-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1988-rolex-lady-datejust-69173-steel-18k-yellow-gold-champagne-roman"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8000.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1997-rolex-lady-datejust-69173-steel-18k-yellow-gold-white-roman-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7850.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1993-rolex-lady-datejust-69173-steel-18k-yellow-gold-blue-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7200.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1990-rolex-lady-datejust-69173-steel-18k-yellow-gold-champagne-tapestry"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1986-rolex-lady-datejust-69173-steel-18k-yellow-gold-champagne-roman"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 9500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1991-rolex-datejust-16233-steel-18k-yellow-gold-mocha-starburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8750.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1988-rolex-datejust-16233-steel-18k-yellow-gold-champagne-linen-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1991-rolex-lady-datejust-69173-steel-18k-yellow-gold-champagne-tapestry"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5450.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1972-rolex-datejust-1601-18k-yellow-gold-steel-champagne-pie-pan-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1969-rolex-datejust-1601-stainless-steel-18k-rose-gold-white-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8650.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1991-rolex-datejust-16233-steel-18k-yellow-gold-champagne-diamond-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6650.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1996-rolex-lady-datejust-69173-two-tone-champagne-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1978-rolex-datejust-16013-steel-18k-yellow-gold-champagne-diamond"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8000.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1988-rolex-datejust-16013-two-tone-champagne-diamond-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 16500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1964-rolex-datejust-1601-18k-yellow-gold-mocha-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 11750.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/2011-rolex-datejust-116233-two-tone-steel-18k-yellow-gold-silver-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 32500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1990-rolex-lady-datejust-69288-18k-yg-roman-obsidian-stone-dial-diamond-bark-bezel"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 35000.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1996-rolex-lady-datejust-69178-18k-yellow-gold-cachalong-stone-diamond-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6850.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1989-rolex-lady-datejust-69173-two-tone-champagne-tapestry-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1989-rolex-lady-datejust-69173-two-tone-champagne-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1989-rolex-datejust-16233-two-tone-champagne-anniversary-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1989-rolex-lady-datejust-69173-two-tone-champagne-linen-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1990-rolex-lady-datejust-69173-two-tone-champagne-roman-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8650.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1988-rolex-datejust-16013-two-tone-champagne-roman-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 10550.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1987-rolex-16013-18k-st-datejust-with-jubilee-bracelet-tiffany-co-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5350.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1991-rolex-18k-st-datejust-computer-dial-jubilee-bracelet-rolex-service-card"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4960.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1983-rolex-16014-datejust-silver-linen-dial-w-creamy-lume-markers-and-hands"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 3450.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1970-rolex-1601-datejust-silver-stick-pan-pie-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4250.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1975-rolex-1601-datejust-silver-linen-dial-beautiful-creamy-hands-lume-plots-all-intact-w-jubilee-bracelet"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 3650.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1969-rolex-1601-datejust-silver-stick-dial-18k-fluted-bezel-folded-jubilee-bracelet"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4850.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1978-rolex-36mm-datejust-model-16014-gray-linen-swiss-only-dial-jubilee-bracelet"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4350.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1973-rolex-datejust-1601-blue-pie-pan-dial-18k-fluted-bezel-folded-jubilee-bracelet-ebay-guarantee-card"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6250.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1971-rolex-datejust-1601-blue-dial-creamy-tritium-markers-jubilee-bracelet"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 18950.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1987-rolex-two-tone-datejust-ref-16013-black-tiffany-co-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4350.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1970-rolex-datejust-ref-1601-silver-dial-3"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1969-rolex-datejust-ref-1601-silver-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 15000.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1974-rolex-datejust-ref-1601-grey-ghost-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4950.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1971-rolex-datejust-ref-1601-grey-linen-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8850.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/2000-rolex-two-tone-oysterquartz-datejust-ref-17013b-silver-dial-w-box-papers"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 240000.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1978-rolex-datejust-18k-wg-ref-1601-lapis-lazuli-stone-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5650.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1971-rolex-datejust-ref-1601-grey-dial-3"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1981-rolex-two-tone-datejust-ref-16013-white-buckley-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 52000.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1980-rolex-datejust-18k-yg-ref-16018-onyx-stone-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5150.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1985-rolex-datejust-ref-16014-silver-dial-2"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4950.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1970-rolex-datejust-ref-1601-silver-linen-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4575.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1979-rolex-datejust-ref-16014-silver-dial-w-vivid-patina"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4950.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1972-rolex-datejust-ref-1601-silver-wide-boy-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1971-rolex-two-tone-datejust-ref-1601-non-luminous-champagne-wide-boy-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4750.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1967-rolex-datejust-ref-1601-brushed-silver-doorstop-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7850.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/unpolished-1991-rolex-two-tone-oysterquartz-datejust-ref-17013-champagne-tropical-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 21500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/unpolished-1979-rolex-datejust-18k-yg-ref-16018-blue-tropical-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4650.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1973-rolex-datejust-ref-1601-silver-sigma-dial-3"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 15500.0,
+        "source": "Matthew Bain",
+        "url": "https://www.matthewbaininc.com/product-page/rolex-yellow-gold-ovetone-datejust-ref-6105"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6500.0,
+        "source": "Wanna Buy A Watch?",
+        "url": "https://wannabuyawatch.com/product/rolex-datejust-ref-1601-ss-14k-wg-circa-1962-2/"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5850.0,
+        "source": "Wanna Buy A Watch?",
+        "url": "https://wannabuyawatch.com/product/rolex-datejust-ref-16013-ss-14k-yg-circa-1981/"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5750.0,
+        "source": "Wanna Buy A Watch?",
+        "url": "https://wannabuyawatch.com/product/rolex-ss-datejust-ref-1601-ss-14k-wg-circa-1970-3/"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6950.0,
+        "source": "Wanna Buy A Watch?",
+        "url": "https://wannabuyawatch.com/product/rolex-datejust-ref-1601-ss-14k-wg-milled-bezel-circa-1962/"
       }
     ],
     "rolex-1500-tropical": [
       {
-        "date": "2026-12-02",
-        "price": 11650.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2023-rolex-124060-submariner-no-date-box-card-wallet-hangtags"
-      },
-      {
-        "date": "2026-12-02",
-        "price": 3050.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1970-rolex-oyster-perpetual-date-ref-1500-silver-dial"
-      },
-      {
-        "date": "2026-12-02",
-        "price": 20500.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1956-rolex-pre-explorer-ovettone-ref-6352-black-honeycomb-dial"
-      },
-      {
-        "date": "2026-12-02",
-        "price": 4000.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1958-tudor-prince-oysterdate-34-ref-7944-black-honeycomb-dial-w-roulette-date"
-      },
-      {
-        "date": "2026-12-02",
-        "price": 1950.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1970s-hamilton-automatic-ref-815005-3-silver-dial-w-blue-accents"
-      },
-      {
-        "date": "2026-12-02",
-        "price": 3250.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1967-rolex-oyster-perpetual-date-ref-1500-silver-dial-1"
-      },
-      {
-        "date": "2026-12-02",
-        "price": 24500.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/unpolished-1985-rolex-oysterquartz-day-date-18k-yg-ref-19018-black-dial"
-      },
-      {
-        "date": "2026-12-02",
-        "price": 8950.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1989-rolex-sea-dweller-ref-16600"
-      },
-      {
-        "date": "2026-12-02",
-        "price": 5450.0,
-        "source": "Wanna Buy A Watch?",
-        "url": "https://wannabuyawatch.com/product/rolex-oyster-perpetual-date-ref-1500-blue-radial-dial-circa-1971/"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 3330.0,
-        "source": "Oldtimer",
-        "url": "https://oldtimer.watch/products/special-listing-for-r-pena-1"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 6500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1993-rolex-oyster-perpetual-date-15210-stainless-steel-black-dial"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 7500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1976-rolex-lady-oyster-perpetual-date-steel-blue-tropical-tiffany-dial"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 4650.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/rolex-oyster-perpetual-date-1500-stainless-steel-grey-sunburst-dial"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 10850.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2002-unworn-rolex-16600-sea-dweller-full-set"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 9150.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/rolex-submariner-5513-w-service-case-creamy-tritium-hands-faded-bezel-insert"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 12950.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1967-rolex-submariner-5513-meters-1st-dial-creamy-hands-lume-plots"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 12850.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2009-rolex-faded-green-bezel-submariner-16610t"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 13250.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2011-rolex-14060m-submariner-service-card-and-wattanty-card"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 22550.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1994-18k-st-rolex-zenth-daytona-16523-black-dial-box-papers-hangtags-booklet"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 27550.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1991-rolex-tiffany-co-explorer-14270-box-papers-hangtags-service-papers"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 11950.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2023-rolex-41mm-submariner-no-date-box-booklets-card-wallet-hangtags"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 12850.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2005-rolex-16610-submariner-green-bezel-with-rolex-service-card"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 12950.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2024-rolex-no-date-41mm-submariner-124060-box-hangtag-warranty-card"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 9850.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2004-rolex-40mm-submariner-14060m-box-papers-chronotag-wallet-booklets"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 11950.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2023-rolex-41mm-datejust-126334-black-dial-fluted-bezel-oyster-bracelet-w-card"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 16950.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1968-rolex-gmt-master-1675-mk-1-dial-long-e-with-fuchsia-bezel-insert"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 13750.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1987-rolex-16760-fat-lady-gmt-master-ii-tropical-marbled-tritium-dial-w-box-booklets"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 3850.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1993-rolex-oyster-perpetual-14010-air-king-precision"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 14850.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1967-rolex-5513-meters-1st-dial-creamy-lume-hands-service-papers"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 3750.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1971-rolex-date-model-1500-with-gray-dial-gilt-hands-gilt-baton-markers-on-strap"
-      },
-      {
-        "date": "2026-12-03",
-        "price": 62950.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1975-rolex-oyster-chronograph-6265-silver-dial-black-sub-dials-box-papers"
-      },
-      {
         "date": "2026-12-03",
         "price": 13750.0,
         "source": "HQ Milton",
@@ -6649,6 +6464,192 @@
       },
       {
         "date": "2026-12-17",
+        "price": 1950.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1970s-hamilton-automatic-ref-815005-3-silver-dial-w-blue-accents"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 3330.0,
+        "source": "Oldtimer",
+        "url": "https://oldtimer.watch/products/special-listing-for-r-pena-1"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4650.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1976-rolex-oyster-perpetual-date-1500-steel-18k-yellow-gold-champagne"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 99999.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1973-rolex-submariner-5513-stainless-steel-black-feet-first-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1993-rolex-oyster-perpetual-date-15210-stainless-steel-black-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1976-rolex-lady-oyster-perpetual-date-steel-blue-tropical-tiffany-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 10850.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2002-unworn-rolex-16600-sea-dweller-full-set"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 9150.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/rolex-submariner-5513-w-service-case-creamy-tritium-hands-faded-bezel-insert"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 12950.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1967-rolex-submariner-5513-meters-1st-dial-creamy-hands-lume-plots"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 12850.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2009-rolex-faded-green-bezel-submariner-16610t"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 13250.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2011-rolex-14060m-submariner-service-card-and-wattanty-card"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 22550.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1994-18k-st-rolex-zenth-daytona-16523-black-dial-box-papers-hangtags-booklet"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 27550.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1991-rolex-tiffany-co-explorer-14270-box-papers-hangtags-service-papers"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 11950.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2023-rolex-41mm-submariner-no-date-box-booklets-card-wallet-hangtags"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 12850.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2005-rolex-16610-submariner-green-bezel-with-rolex-service-card"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 12950.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2024-rolex-no-date-41mm-submariner-124060-box-hangtag-warranty-card"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 9850.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2004-rolex-40mm-submariner-14060m-box-papers-chronotag-wallet-booklets"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 11950.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2023-rolex-41mm-datejust-126334-black-dial-fluted-bezel-oyster-bracelet-w-card"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 16950.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1968-rolex-gmt-master-1675-mk-1-dial-long-e-with-fuchsia-bezel-insert"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 13750.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1987-rolex-16760-fat-lady-gmt-master-ii-tropical-marbled-tritium-dial-w-box-booklets"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 3850.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1993-rolex-oyster-perpetual-14010-air-king-precision"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 14850.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1967-rolex-5513-meters-1st-dial-creamy-lume-hands-service-papers"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 3750.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1971-rolex-date-model-1500-with-gray-dial-gilt-hands-gilt-baton-markers-on-strap"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 62950.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1975-rolex-oyster-chronograph-6265-silver-dial-black-sub-dials-box-papers"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 13750.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1973-rolex-5513-submariner-creamy-lume-hands-all-original-box-booklets-papers"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 10550.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1981-rolex-oyster-perpetual-dominos-air-king-model-5500"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 11000.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2000-rolex-16710-gmt-master-ii-with-faded-pepsi-insert"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 11650.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2023-rolex-124060-submariner-no-date-box-card-wallet-hangtags"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 3050.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1970-rolex-oyster-perpetual-date-ref-1500-silver-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 20500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1956-rolex-pre-explorer-ovettone-ref-6352-black-honeycomb-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4000.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1958-tudor-prince-oysterdate-34-ref-7944-black-honeycomb-dial-w-roulette-date"
+      },
+      {
+        "date": "2026-12-18",
         "price": 1950.0,
         "source": "Craft + Tailored",
         "url": "https://craftandtailored.com/products/1970s-hamilton-automatic-ref-815005-3-silver-dial-w-blue-accents"
@@ -6657,18 +6658,6 @@
     "dj-16030": [
       {
         "date": "2026-07-31",
-        "price": 7650.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1986-rolex-datejust-16030-stainless-steel-grey-tapestry-dial"
-      },
-      {
-        "date": "2026-07-31",
-        "price": 4650.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1982-rolex-st-st-datejust-steel-fluted-bezel-model-16030-silver-dial-creamy-lume-plots-with-gold-hands-hour-markers"
-      },
-      {
-        "date": "2026-07-31",
         "price": 4350.0,
         "source": "Craft + Tailored",
         "url": "https://craftandtailored.com/products/1984-rolex-datejust-ref-16030-silver-dial"
@@ -9651,72 +9640,24 @@
       },
       {
         "date": "2026-12-17",
+        "price": 4350.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1984-rolex-datejust-ref-16030-silver-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4650.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1982-rolex-st-st-datejust-steel-fluted-bezel-model-16030-silver-dial-creamy-lume-plots-with-gold-hands-hour-markers"
+      },
+      {
+        "date": "2026-12-18",
         "price": 4350.0,
         "source": "Craft + Tailored",
         "url": "https://craftandtailored.com/products/1984-rolex-datejust-ref-16030-silver-dial"
       }
     ],
     "op-1002": [
-      {
-        "date": "2026-10-27",
-        "price": 11750.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2023-rolex-31mm-oyster-perpetual-277200-turquoise-blue-celebration-motif-31mm-full-set"
-      },
-      {
-        "date": "2026-10-27",
-        "price": 3550.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1987-rolex-oyster-perpetual-air-king-5500-blue-dial-smooth-bezel"
-      },
-      {
-        "date": "2026-10-27",
-        "price": 4750.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1987-rolex-oyster-perpetual-air-king-precision-silver-stick-dial-box-tags-papers"
-      },
-      {
-        "date": "2026-10-27",
-        "price": 10500.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1966-rolex-oyster-perpetual-9k-yg-ref-1002-brushed-silver-dial-w-britton-sons-made-14k-yg-rolex-bracelet"
-      },
-      {
-        "date": "2026-10-27",
-        "price": 6800.0,
-        "source": "Matthew Bain",
-        "url": "https://www.matthewbaininc.com/product-page/rolex-two-tone-oyster-perpetual-ref-14233"
-      },
-      {
-        "date": "2026-10-28",
-        "price": 8650.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1960s-rolex-oyster-perpetual-1005-14k-yellow-gold-champagne-sunburst-dial"
-      },
-      {
-        "date": "2026-10-28",
-        "price": 8650.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1960-rolex-oyster-perpetual-1005-18k-yellow-gold-champagne-sunburst-dial"
-      },
-      {
-        "date": "2026-10-28",
-        "price": 9850.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2025-rolex-124300-oyster-perpetual-green-dial-full-set"
-      },
-      {
-        "date": "2026-10-28",
-        "price": 11750.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2023-rolex-31mm-oyster-perpetual-277200-turquoise-blue-celebration-motif-31mm-full-set"
-      },
-      {
-        "date": "2026-10-28",
-        "price": 3550.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1987-rolex-oyster-perpetual-air-king-5500-blue-dial-smooth-bezel"
-      },
       {
         "date": "2026-10-28",
         "price": 4750.0,
@@ -12656,63 +12597,69 @@
         "price": 4950.0,
         "source": "Wanna Buy A Watch?",
         "url": "https://wannabuyawatch.com/product/rolex-oyster-perpetual-midsize-ref-67480-salmon-explorer-dial-circa-1996/"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8650.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1960s-rolex-oyster-perpetual-1005-14k-yellow-gold-champagne-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 9850.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2025-rolex-124300-oyster-perpetual-green-dial-full-set"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 11750.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2023-rolex-31mm-oyster-perpetual-277200-turquoise-blue-celebration-motif-31mm-full-set"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 3550.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1987-rolex-oyster-perpetual-air-king-5500-blue-dial-smooth-bezel"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4750.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1987-rolex-oyster-perpetual-air-king-precision-silver-stick-dial-box-tags-papers"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 10500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1966-rolex-oyster-perpetual-9k-yg-ref-1002-brushed-silver-dial-w-britton-sons-made-14k-yg-rolex-bracelet"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7800.0,
+        "source": "Matthew Bain",
+        "url": "https://www.matthewbaininc.com/product-page/minty-rolex-18kt-yellow-gold-oyster-perpetual-ref-1002"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4950.0,
+        "source": "Wanna Buy A Watch?",
+        "url": "https://wannabuyawatch.com/product/rolex-oyster-perpetual-31mm-midsize-blue-explorer-dial-ref-67480-circa-1990s/"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5850.0,
+        "source": "Wanna Buy A Watch?",
+        "url": "https://wannabuyawatch.com/product/lady-rolex-oyster-perpetual-ref-67183-circa-1990/"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4950.0,
+        "source": "Wanna Buy A Watch?",
+        "url": "https://wannabuyawatch.com/product/rolex-oyster-perpetual-midsize-ref-67480-salmon-explorer-dial-circa-1996/"
       }
     ],
     "precision-6427": [
-      {
-        "date": "2026-10-08",
-        "price": 20250.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1981-rolex-16808-18k-submariner-blue-dial-newer-tritium-hands"
-      },
-      {
-        "date": "2026-10-08",
-        "price": 46550.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1976-18k-rolex-1680-submariner-yellow-gold-with-beautiful-brown-color-changed-nipple-dial"
-      },
-      {
-        "date": "2026-10-08",
-        "price": 13250.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2023-rolex-41mm-datejust-126334-blue-dial-silver-roman-markers-jubilee-band-box-card-hangtags"
-      },
-      {
-        "date": "2026-10-08",
-        "price": 10550.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1993-rolex-gmt-master-16700-pepsi-insert-tritium-hands-lume-plots"
-      },
-      {
-        "date": "2026-10-08",
-        "price": 11000.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1960-rolex-veriflat-precision-18k-rg-ref-6512-occ-dial"
-      },
-      {
-        "date": "2026-10-08",
-        "price": 3350.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1966-rolex-oyster-precision-ref-6427-silver-dial"
-      },
-      {
-        "date": "2026-10-09",
-        "price": 14000.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1981-rolex-cellini-4170-18k-yellow-gold-dark-blue-sunburst-roman-dial"
-      },
-      {
-        "date": "2026-10-09",
-        "price": 10500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1980-rolex-oysterquartz-datejust-17000-stainless-steel-white-buckley-dial"
-      },
-      {
-        "date": "2026-10-09",
-        "price": 20250.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1981-rolex-16808-18k-submariner-blue-dial-newer-tritium-hands"
-      },
       {
         "date": "2026-10-09",
         "price": 46550.0,
@@ -15655,180 +15602,66 @@
       },
       {
         "date": "2026-12-17",
+        "price": 3350.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1966-rolex-oyster-precision-ref-6427-silver-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1991-rolex-air-king-14000-stainless-steel-champagne-sunburst-stick-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4650.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1974-rolex-oyster-precision-6426-stainless-steel-blue-sunburst-stick-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 18500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1979-rolex-datejust-midsize-6827-18k-yellow-gold-fluted-champagne-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 20250.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1981-rolex-16808-18k-submariner-blue-dial-newer-tritium-hands"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 46550.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1976-18k-rolex-1680-submariner-yellow-gold-with-beautiful-brown-color-changed-nipple-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 13250.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2023-rolex-41mm-datejust-126334-blue-dial-silver-roman-markers-jubilee-band-box-card-hangtags"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 10550.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1993-rolex-gmt-master-16700-pepsi-insert-tritium-hands-lume-plots"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 11000.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1960-rolex-veriflat-precision-18k-rg-ref-6512-occ-dial"
+      },
+      {
+        "date": "2026-12-18",
         "price": 3350.0,
         "source": "Craft + Tailored",
         "url": "https://craftandtailored.com/products/1966-rolex-oyster-precision-ref-6427-silver-dial"
       }
     ],
     "date-1503": [
-      {
-        "date": "2026-11-29",
-        "price": 1450.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1973-tudor-princess-oysterdate-ref-7637-4-silver-dial"
-      },
-      {
-        "date": "2026-11-29",
-        "price": 23750.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1973-rolex-day-date-18k-yg-ref-1803-champagne-wide-boy-sigma-dial-w-box-papers"
-      },
-      {
-        "date": "2026-11-29",
-        "price": 2850.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1970-tudor-prince-oysterdate-jumbo-ref-7024-0-silver-dial"
-      },
-      {
-        "date": "2026-11-29",
-        "price": 5150.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1957-rolex-oyster-perpetual-18k-yg-ref-6567-champagne-occ-concentric-dial"
-      },
-      {
-        "date": "2026-11-29",
-        "price": 17500.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1976-rolex-oyster-perpetual-date-ref-1530"
-      },
-      {
-        "date": "2026-11-29",
-        "price": 3850.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1968-tudor-oyster-prince-date-ref-7966-0-white-railroad-dial"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 8500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/2005-rolex-datejust-turn-o-graph-116264-steel-18k-white-gold-white-dial"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 6500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/2006-rolex-oyster-perpetual-date-15200-stainless-steel-grey-sunburst-dial"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 8850.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1974-rolex-oyster-perpetual-date-1503-14k-yellow-gold-champagne-sunburst-dial"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 10500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1981-rolex-datejust-15037-14k-yellow-gold-navy-blue-sunburst-dial"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 11500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1979-rolex-oyster-perpetual-date-1503-14k-yellow-gold-purple-sunburst-dial"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 13500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1986-rolex-oyster-perpetual-date-15037-14k-yellow-gold-dark-blue-diamond-dial"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 8750.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1978-rolex-oyster-perpetual-date-1503-14k-yellow-gold-champagne-dial"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 9150.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2002-rolex-17014-blue-dial-oyster-quartz-datejust-blue-dial-w-box-wallet-calendar-and-papers"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 12350.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2020-rolex-126331-18k-rose-gold-stainless-chocolate-dial-datejust-box-card-booklet-wallet-hangtags"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 4950.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1984-rolex-datejust-silver-dial-with-creamy-lume-plots"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 12250.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2020-rolex-126333-18k-st-oyster-bracelet-datejust-41mm-white-dial-w-box-card-booklets-hangtags"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 13550.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2021-rolex-41mm-wimbledon-st-st-datejust-on-jubilee-box-booklets-card-hangtags"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 13950.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2023-rolex-st-st-126334-wimbledon-41mm-datejust-jubilee-bracelet-full-set"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 5500.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2015-rolex-116234-datejust-silver-dial-fluted-bezel-oyster-bracelet-w-card"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 5650.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/rolex-16264-blue-dial-turnograph-datejust"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 10450.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/unpolished-1974-rolex-day-date-18k-yg-ref-1803-champagne-non-luminous-dial"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 7650.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1984-tudor-submariner-ref-76100-blue-dial"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 98500.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/unpolished-1981-rolex-day-date-18k-yg-ref-18038-red-stella-dial"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 10500.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1946-rolex-oyster-perpetual-bubble-back-18k-rg-ref-3131"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 5250.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1953-rolex-oysterdate-precision-ref-6294-non-luminous-white-waffle-dial-w-roulette-date"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 56500.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1991-rolex-day-date-18k-wg-bark-ref-18239-slate-diamond-pleiades-dial-w-recent-rsc-card"
-      },
-      {
-        "date": "2026-12-01",
-        "price": 31500.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/2018-rolex-day-date-18k-rg-ref-118235-pink-diamond-marker-dial-w-full-set"
-      },
       {
         "date": "2026-12-01",
         "price": 4500.0,
@@ -18660,225 +18493,177 @@
         "price": 17500.0,
         "source": "Craft + Tailored",
         "url": "https://craftandtailored.com/products/1976-rolex-oyster-perpetual-date-ref-1530"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 12850.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1967-rolex-day-date-1803-18k-yellow-gold-champagne-sunburst-sigma-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 25000.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1990-rolex-lady-datejust-69178-18k-yellow-gold-ferrite-stone-roman-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4750.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1970-rolex-oyster-perpetual-date-1505-two-tone-champagne-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/2005-rolex-datejust-turn-o-graph-116264-steel-18k-white-gold-white-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/2006-rolex-oyster-perpetual-date-15200-stainless-steel-grey-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8850.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1974-rolex-oyster-perpetual-date-1503-14k-yellow-gold-champagne-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 9150.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2002-rolex-17014-blue-dial-oyster-quartz-datejust-blue-dial-w-box-wallet-calendar-and-papers"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 12350.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2020-rolex-126331-18k-rose-gold-stainless-chocolate-dial-datejust-box-card-booklet-wallet-hangtags"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4950.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1984-rolex-datejust-silver-dial-with-creamy-lume-plots"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 12250.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2020-rolex-126333-18k-st-oyster-bracelet-datejust-41mm-white-dial-w-box-card-booklets-hangtags"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 13550.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2021-rolex-41mm-wimbledon-st-st-datejust-on-jubilee-box-booklets-card-hangtags"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 13950.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2023-rolex-st-st-126334-wimbledon-41mm-datejust-jubilee-bracelet-full-set"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5500.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2015-rolex-116234-datejust-silver-dial-fluted-bezel-oyster-bracelet-w-card"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5650.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/rolex-16264-blue-dial-turnograph-datejust"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 10750.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/unpolished-1974-rolex-day-date-18k-yg-ref-1803-champagne-non-luminous-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7650.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1984-tudor-submariner-ref-76100-blue-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 98500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/unpolished-1981-rolex-day-date-18k-yg-ref-18038-red-stella-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 10500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1946-rolex-oyster-perpetual-bubble-back-18k-rg-ref-3131"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5250.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1953-rolex-oysterdate-precision-ref-6294-non-luminous-white-waffle-dial-w-roulette-date"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 56500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1991-rolex-day-date-18k-wg-bark-ref-18239-slate-diamond-pleiades-dial-w-recent-rsc-card"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 31500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/2018-rolex-day-date-18k-rg-ref-118235-pink-diamond-marker-dial-w-full-set"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/unpolished-1997-tudor-small-block-prince-date-chronograph-ref-79280-silver-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8250.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1987-rolex-oyster-perpetual-date-ref-15010-silver-tiffany-co-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 1450.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1973-tudor-princess-oysterdate-ref-7637-4-silver-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 23750.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1973-rolex-day-date-18k-yg-ref-1803-champagne-wide-boy-sigma-dial-w-box-papers"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 2850.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1970-tudor-prince-oysterdate-jumbo-ref-7024-0-silver-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5150.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1957-rolex-oyster-perpetual-18k-yg-ref-6567-champagne-occ-concentric-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 17500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1976-rolex-oyster-perpetual-date-ref-1530"
       }
     ],
     "rolex-ladies-cocktail": [
-      {
-        "date": "2026-12-04",
-        "price": 36500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1981-rolex-ladies-cellini-5021-18k-yg-diamond-bezel-tortoiseshell-dial"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 7500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/rolex-ladies-chameleon-18k-yellow-gold-cream-patina-dial"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 77500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/2004-rolex-daytona-beach-116519-18k-white-gold-green-chrysoprase-stone"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 11500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/rolex-ladies-chameleon-integrated-14k-yellow-gold-silver-sunburst-dial"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 12500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1973-rolex-day-date-1803-18k-yellow-gold-silver-sunburst-dial"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 36500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/2002-rolex-cosmograph-daytona-116518-18k-yellow-gold-blue-sunburst-dial"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 15500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/rolex-ladies-cocktail-8192-integrated-14k-yellow-gold-diamond-bezel-champagne-bark-dial"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 22000.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1979-rolex-day-date-18038-18k-yellow-gold-black-dial-italian-day-wheel"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 35500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1995-rolex-day-date-18378-18k-yellow-gold-diamond-ruby-string-dial"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 17500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1986-rolex-lady-datejust-69178-18k-yellow-gold-blue-boiler-gauge-dial"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 19500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1979-rolex-lady-datejust-6917-president-18k-yellow-gold-birch-wood-dial"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 36500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1999-rolex-day-date-18208-18k-yellow-gold-mother-of-pearl-guilloche-roman-dial"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 4250.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1960-rolex-royal-precision-6426-two-tone-champagne-sunburst-patina-dial"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 26500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1989-rolex-day-date-18039-18k-white-gold-silver-diamond-dial"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 14000.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1980-rolex-day-date-18038-18k-yellow-gold-champagne-roman-dial"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 27500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/2002-rolex-day-date-118209-18k-white-gold-white-roman-dial"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 9850.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2019-rolex-114060-40mm-submariner-box-card-wallet-hangtag-chrono-tag"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 11950.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/unworn-2021-rolex-submariner-124060-full-set"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 52500.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2020-rolex-daytona-116509-blue-dial-full-set-never-worn-with-stickers"
-      },
-      {
-        "date": "2026-12-04",
-        "price": 11250.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2005-rolex-16710-gmt-master-ii-black-red-bezel-insert"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 36000.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/2015-rolex-cosmograph-daytona-116519-18k-white-gold-grey-racing-dial"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 26500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1990-rolex-ladies-cellini-2732-18k-yg-diamond-tahitian-mother-of-pearl"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 9500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1976-rolex-cellini-4133-18k-yellow-gold-champagne-dial"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 72500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1976-rolex-king-midas-cellini-4315-18k-yellow-gold-champagne-dial"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 18500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1987-rolex-lady-datejust-69178-18k-yellow-gold-champagne-chevrolet-diamond"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 12500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/rolex-ladies-cocktail-18k-yellow-gold-diamond-bezel-silver-dial"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 8850.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1990-rolex-cellini-5114-18k-yellow-gold-diamond-bezel-champagne-sunburst"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 14000.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1969-rolex-datejust-turn-o-graph-1625-18k-yellow-gold-mocha-brown-dial"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 55000.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1995-rolex-ladies-cellini-5179-18k-yellow-gold-diamond-bezel-kiwi-dial"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 68500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1976-rolex-midas-cellini-4316-18k-white-gold-silver-roman-dial"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 8650.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1976-rolex-cellini-4112-18k-white-gold-navy-blue-sunburst-dial"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 28500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1991-rolex-day-date-18239-18k-wg-blue-sunburst-dial-italian-day-wheel"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 38500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1984-rolex-gmt-master-16758-18k-yellow-gold-brown-root-beer-dial"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 6500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1966-rolex-ladies-precision-18k-yellow-gold-champagne-sunburst-dial"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 15500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1989-rolex-day-date-18238-18k-yellow-gold-champagne-factory-diamond-dial"
-      },
-      {
-        "date": "2026-12-05",
-        "price": 8500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/rolex-cellini-5115-18k-yellow-gold-champagne-anniversary-dial"
-      },
       {
         "date": "2026-12-05",
         "price": 36500.0,
@@ -21662,87 +21447,225 @@
         "price": 11250.0,
         "source": "HQ Milton",
         "url": "https://hqmilton.com/products/2005-rolex-16710-gmt-master-ii-black-red-bezel-insert"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 38500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/2000-rolex-day-date-118239-18k-white-gold-cherry-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 13500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1973-rolex-day-date-1803-18k-yellow-gold-champagne-linen-stick-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 13500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1979-rolex-day-date-18078-18k-yellow-gold-bark-bezel-champagne-diamond"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 31500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1987-rolex-day-date-18038-18k-yellow-gold-blue-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 13500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1960s-1970s-rolex-ladies-orchid-18k-yellow-gold-champagne-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 36000.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/2015-rolex-cosmograph-daytona-116519-18k-white-gold-grey-racing-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 28500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1990-rolex-ladies-cellini-2732-18k-yg-diamond-tahitian-mother-of-pearl"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 9500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1976-rolex-cellini-4133-18k-yellow-gold-champagne-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 72500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1976-rolex-king-midas-cellini-4315-18k-yellow-gold-champagne-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 18500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1987-rolex-lady-datejust-69178-18k-yellow-gold-champagne-chevrolet-diamond"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 14500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/rolex-ladies-cocktail-18k-yellow-gold-diamond-bezel-silver-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8850.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1990-rolex-cellini-5114-18k-yellow-gold-diamond-bezel-champagne-sunburst"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 14000.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1969-rolex-datejust-turn-o-graph-1625-18k-yellow-gold-mocha-brown-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 56500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1995-rolex-ladies-cellini-5179-18k-yellow-gold-diamond-bezel-kiwi-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 68500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1976-rolex-midas-cellini-4316-18k-white-gold-silver-roman-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8650.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1976-rolex-cellini-4112-18k-white-gold-navy-blue-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 28500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1991-rolex-day-date-18239-18k-wg-blue-sunburst-dial-italian-day-wheel"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 38500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1984-rolex-gmt-master-16758-18k-yellow-gold-brown-root-beer-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1966-rolex-ladies-precision-18k-yellow-gold-champagne-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 15500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1989-rolex-day-date-18238-18k-yellow-gold-champagne-factory-diamond-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/rolex-cellini-5115-18k-yellow-gold-champagne-anniversary-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 38500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1981-rolex-ladies-cellini-5021-18k-yg-diamond-bezel-tortoiseshell-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/rolex-ladies-chameleon-18k-yellow-gold-cream-patina-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 77500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/2004-rolex-daytona-beach-116519-18k-white-gold-green-chrysoprase-stone"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 11500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/rolex-ladies-chameleon-integrated-14k-yellow-gold-silver-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 12500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1973-rolex-day-date-1803-18k-yellow-gold-silver-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 36500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/2002-rolex-cosmograph-daytona-116518-18k-yellow-gold-blue-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 15500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/rolex-ladies-cocktail-8192-integrated-14k-yellow-gold-diamond-bezel-champagne-bark-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 22000.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1979-rolex-day-date-18038-18k-yellow-gold-black-dial-italian-day-wheel"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 35500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1995-rolex-day-date-18378-18k-yellow-gold-diamond-ruby-string-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 17500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1986-rolex-lady-datejust-69178-18k-yellow-gold-blue-boiler-gauge-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 19500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1979-rolex-lady-datejust-6917-president-18k-yellow-gold-birch-wood-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 9850.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2019-rolex-114060-40mm-submariner-box-card-wallet-hangtag-chrono-tag"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 11950.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/unworn-2021-rolex-submariner-124060-full-set"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 52500.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2020-rolex-daytona-116509-blue-dial-full-set-never-worn-with-stickers"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 11250.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2005-rolex-16710-gmt-master-ii-black-red-bezel-insert"
       }
     ],
     "dj-1603-blue": [
-      {
-        "date": "2026-10-20",
-        "price": 8500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1984-rolex-datejust-16030-stainless-steel-grey-tapestry-dial"
-      },
-      {
-        "date": "2026-10-20",
-        "price": 4850.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1969-rolex-datejust-1603-sigma-pie-pan-slate-dial-w-jubilee-bracelet"
-      },
-      {
-        "date": "2026-10-20",
-        "price": 4650.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1964-rolex-datejust-ref-1603-silver-dial"
-      },
-      {
-        "date": "2026-10-20",
-        "price": 6750.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1972-rolex-datejust-ref-1603-black-confetti-dial"
-      },
-      {
-        "date": "2026-10-20",
-        "price": 6100.0,
-        "source": "Matthew Bain",
-        "url": "https://www.matthewbaininc.com/product-page/rolex-stainless-steel-datejust-ref-1603"
-      },
-      {
-        "date": "2026-10-21",
-        "price": 6500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1979-rolex-datejust-16030-stainless-steel-blue-sunburst-gold-index-dial"
-      },
-      {
-        "date": "2026-10-21",
-        "price": 8500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1984-rolex-datejust-16030-stainless-steel-grey-tapestry-dial"
-      },
-      {
-        "date": "2026-10-21",
-        "price": 4850.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/1969-rolex-datejust-1603-sigma-pie-pan-slate-dial-w-jubilee-bracelet"
-      },
-      {
-        "date": "2026-10-21",
-        "price": 4650.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1964-rolex-datejust-ref-1603-silver-dial"
-      },
-      {
-        "date": "2026-10-21",
-        "price": 6750.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1972-rolex-datejust-ref-1603-black-confetti-dial"
-      },
-      {
-        "date": "2026-10-21",
-        "price": 6100.0,
-        "source": "Matthew Bain",
-        "url": "https://www.matthewbaininc.com/product-page/rolex-stainless-steel-datejust-ref-1603"
-      },
-      {
-        "date": "2026-10-22",
-        "price": 6500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1979-rolex-datejust-16030-stainless-steel-blue-sunburst-gold-index-dial"
-      },
-      {
-        "date": "2026-10-22",
-        "price": 8500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1984-rolex-datejust-16030-stainless-steel-grey-tapestry-dial"
-      },
       {
         "date": "2026-10-22",
         "price": 4850.0,
@@ -24664,51 +24587,87 @@
         "price": 5750.0,
         "source": "Wanna Buy A Watch?",
         "url": "https://wannabuyawatch.com/product/rolex-ss-datejust-ref-1603-circa-1970/"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6000.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1970-rolex-datejust-1603-steel-engine-turned-bezel-black-stick-index-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5250.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1978-rolex-datejust-1603-stainless-steel-engine-turned-bezel-silver-linen"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8750.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1990-rolex-datejust-16220-steel-engine-turned-bezel-blue-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6650.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/2000-rolex-lady-datejust-79174-steel-18k-white-gold-blue-roman-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 11500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/2005-rolex-datejust-116233-steel-18k-yellow-gold-blue-vignette-diamond"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 8250.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1999-rolex-datejust-16220-stainless-steel-salmon-sunburst-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4850.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1969-rolex-datejust-1603-sigma-pie-pan-slate-dial-w-jubilee-bracelet"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4950.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1975-rolex-datejust-ref-1603-silver-sigma-dial-w-pumpkin-lume"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1971-rolex-datejust-ref-1603-silver-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4400.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1966-rolex-datejust-ref-1603-silver-patina-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4650.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1964-rolex-datejust-ref-1603-silver-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6750.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1972-rolex-datejust-ref-1603-black-confetti-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5750.0,
+        "source": "Wanna Buy A Watch?",
+        "url": "https://wannabuyawatch.com/product/rolex-ss-datejust-ref-1603-circa-1970/"
       }
     ],
     "rolex-6238-predaytona": [
-      {
-        "date": "2026-10-23",
-        "price": 18550.0,
-        "source": "HQ Milton",
-        "url": "https://hqmilton.com/products/2004-rolex-white-dial-daytona-116520-box-papers-booklets-hangtag"
-      },
-      {
-        "date": "2026-10-23",
-        "price": 7350.0,
-        "source": "Analog/Shift",
-        "url": "https://analogshift.com/products/omega-speedmaster-titanium-anniversary-series-as12715"
-      },
-      {
-        "date": "2026-10-23",
-        "price": 6900.0,
-        "source": "Analog/Shift",
-        "url": "https://analogshift.com/products/omega-speedmaster-anniversary-limited-edition-as12766"
-      },
-      {
-        "date": "2026-10-23",
-        "price": 6950.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/2022-zenith-defy-skyline-1-10th-second-ref-03-9300-3620-black-dial-w-box-papers"
-      },
-      {
-        "date": "2026-10-23",
-        "price": 7750.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1978-tudor-big-block-chronograph-ref-94210-silver-solo-dial"
-      },
-      {
-        "date": "2026-10-23",
-        "price": 5950.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1992-tudor-big-block-chronograph-ref-79180-silver-dial"
-      },
-      {
-        "date": "2026-10-23",
-        "price": 10000.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1960s-heuer-carrera-12-2nd-execution-ref-2447d-silver-decimal-dial"
-      },
       {
         "date": "2026-10-23",
         "price": 26500.0,
@@ -27666,6 +27625,48 @@
         "price": 10000.0,
         "source": "Craft + Tailored",
         "url": "https://craftandtailored.com/products/1960s-heuer-carrera-12-2nd-execution-ref-2447d-silver-decimal-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 25500.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/2010-rolex-cosmograph-daytona-116520-stainless-steel-black-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 18550.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/2004-rolex-white-dial-daytona-116520-box-papers-booklets-hangtag"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4250.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1960s-lip-chronograph-ref-830-silver-blue-paul-newman-sector-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6950.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/2022-zenith-defy-skyline-1-10th-second-ref-03-9300-3620-black-dial-w-box-papers"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7750.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1978-tudor-big-block-chronograph-ref-94210-silver-solo-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 5950.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1992-tudor-big-block-chronograph-ref-79180-silver-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 10000.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1960s-heuer-carrera-12-2nd-execution-ref-2447d-silver-decimal-dial"
       }
     ],
     "dj-1601-silver-black": [
@@ -30506,28 +30507,28 @@
         "price": 25000.0,
         "source": "Craft + Tailored",
         "url": "https://craftandtailored.com/products/unpolished-1979-rolex-datejust-18k-yg-ref-16018-white-buckley-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6750.0,
+        "source": "Danny's Vintage",
+        "url": "https://dannysvintagewatches.com/products/1986-rolex-datejust-16013-stainless-steel-18k-yellow-gold-black-diamond"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 9250.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1978-rolex-16018-18k-datejust-black-diamond-dial-on-strap"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 25000.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/unpolished-1979-rolex-datejust-18k-yg-ref-16018-white-buckley-dial"
       }
     ],
     "dj-1600-taupe": [
       {
-        "date": "2026-08-25",
-        "price": 4850.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1975-rolex-datejust-ref-1600-silver-sigma-dial-2"
-      },
-      {
-        "date": "2026-08-25",
-        "price": 8900.0,
-        "source": "Matthew Bain",
-        "url": "https://www.matthewbaininc.com/product-page/full-set-rolex-stainless-steel-datejust-ref-1600"
-      },
-      {
-        "date": "2026-08-26",
-        "price": 9000.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/1978-rolex-datejust-16000-stainless-steel-white-buckley-dial"
-      },
-      {
         "date": "2026-08-26",
         "price": 6250.0,
         "source": "HQ Milton",
@@ -33505,6 +33506,24 @@
       },
       {
         "date": "2026-12-17",
+        "price": 6500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1978-rolex-datejust-ref-16000-white-buckley-dial-w-pumpkin-patina"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6250.0,
+        "source": "HQ Milton",
+        "url": "https://hqmilton.com/products/1982-rolex-16000-white-roman-buckley-dial-smooth-bezel-oyster-bracelet"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 4950.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1975-rolex-two-tone-datejust-ref-1600-silver-sigma-dial"
+      },
+      {
+        "date": "2026-12-18",
         "price": 6500.0,
         "source": "Craft + Tailored",
         "url": "https://craftandtailored.com/products/1978-rolex-datejust-ref-16000-white-buckley-dial-w-pumpkin-patina"
@@ -33512,24 +33531,6 @@
     ],
     "rolex-6062-steel": [
       {
-        "date": "2026-06-10",
-        "price": 3650.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1940s-movado-triple-calendar-gold-plated-ref-14783-w-breguet-numeral-dial"
-      },
-      {
-        "date": "2026-06-10",
-        "price": 68750.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1955-rolex-oyster-precision-ref-6246-black-honeycomb-stelline-dial"
-      },
-      {
-        "date": "2026-06-11",
-        "price": 3650.0,
-        "source": "Craft + Tailored",
-        "url": "https://craftandtailored.com/products/1940s-movado-triple-calendar-gold-plated-ref-14783-w-breguet-numeral-dial"
-      },
-      {
         "date": "2026-06-11",
         "price": 68750.0,
         "source": "Craft + Tailored",
@@ -36507,48 +36508,30 @@
       },
       {
         "date": "2026-12-17",
+        "price": 3650.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1940s-movado-triple-calendar-gold-plated-ref-14783-w-breguet-numeral-dial"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 3950.0,
+        "source": "Analog/Shift",
+        "url": "https://analogshift.com/products/eska-triple-calendar-chronograph-as12936"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 1075.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/mint-1950s-f-l-calendar-dress-watch-gold-plated-cal-as1380"
+      },
+      {
+        "date": "2026-12-18",
         "price": 3650.0,
         "source": "Craft + Tailored",
         "url": "https://craftandtailored.com/products/1940s-movado-triple-calendar-gold-plated-ref-14783-w-breguet-numeral-dial"
       }
     ],
     "omega-seamaster-deville-linen": [
-      {
-        "date": "2026-07-24",
-        "price": 3500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/omega-seamaster-de-ville-165-020-stainless-steel-silver-sunburst-dial"
-      },
-      {
-        "date": "2026-07-24",
-        "price": 1950.0,
-        "source": "Wanna Buy A Watch?",
-        "url": "https://wannabuyawatch.com/product/omega-automatic-seamaster-deville-ref-165-020-circa-1966/"
-      },
-      {
-        "date": "2026-07-25",
-        "price": 3500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/omega-seamaster-de-ville-165-020-stainless-steel-silver-sunburst-dial"
-      },
-      {
-        "date": "2026-07-25",
-        "price": 1950.0,
-        "source": "Wanna Buy A Watch?",
-        "url": "https://wannabuyawatch.com/product/omega-automatic-seamaster-deville-ref-165-020-circa-1966/"
-      },
-      {
-        "date": "2026-07-26",
-        "price": 3500.0,
-        "source": "Danny's Vintage",
-        "url": "https://dannysvintagewatches.com/products/omega-seamaster-de-ville-165-020-stainless-steel-silver-sunburst-dial"
-      },
-      {
-        "date": "2026-07-26",
-        "price": 1950.0,
-        "source": "Wanna Buy A Watch?",
-        "url": "https://wannabuyawatch.com/product/omega-automatic-seamaster-deville-ref-165-020-circa-1966/"
-      },
       {
         "date": "2026-07-27",
         "price": 3500.0,
@@ -39509,6 +39492,42 @@
       },
       {
         "date": "2026-12-17",
+        "price": 2950.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1972-omega-de-ville-emerald-gold-plated-ref-511-0383-by-andrew-grima"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 7888.0,
+        "source": "Analog/Shift",
+        "url": "https://analogshift.com/products/omega-deville-tresor-as13138"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 3950.0,
+        "source": "Analog/Shift",
+        "url": "https://analogshift.com/products/omega-constellation-as12980"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 11500.0,
+        "source": "Analog/Shift",
+        "url": "https://analogshift.com/products/omega-constellation-day-date-as10744"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 1950.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/1974-omega-de-ville-automatic-ref-166-0163-uss-honors-watch"
+      },
+      {
+        "date": "2026-12-18",
+        "price": 2500.0,
+        "source": "Craft + Tailored",
+        "url": "https://craftandtailored.com/products/lnos-1970s-omega-de-ville-gold-plated-ref-156-0002-cal-684-w-box"
+      },
+      {
+        "date": "2026-12-18",
         "price": 2950.0,
         "source": "Craft + Tailored",
         "url": "https://craftandtailored.com/products/1972-omega-de-ville-emerald-gold-plated-ref-511-0383-by-andrew-grima"
